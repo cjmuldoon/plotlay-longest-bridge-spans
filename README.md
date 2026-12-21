@@ -41,6 +41,7 @@ Wikidata lists 46 suspension bridges open to traffic with a main span of 1,000 m
 | `query/spans.rq` | The Wikidata SPARQL query |
 | `scripts/spans.py` | Raw answer to `spans_1000m.csv` |
 | `notebook.ipynb` | The comparisons and the chart |
+| `powerbi/README.md` | A Power BI guide: loading the tables, two charts, the measures and what they read |
 | `visuals/` | The 3D pictures and the charts |
 
 ## Read it carefully
