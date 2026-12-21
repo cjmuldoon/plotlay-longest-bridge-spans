@@ -1,0 +1,14 @@
+The world's longest bridge spans, across Sydney Harbour. Copyright 2026 Craig Muldoon. Made with Plotlay (https://www.getplotlay.com).
+
+DATA (data/)
+  Bridge figures: Transport for NSW; Golden Gate Bridge, Highway and Transportation District; Honshu-Shikoku Bridge
+  Expressway; General Directorate of Highways (KGM), Turkiye. Checked against Wikidata, CC0.
+  Spans of 1,000 m and more: Wikidata (https://www.wikidata.org), CC0, read 21 December 2026.
+
+PICTURES (visuals/)
+  Aerial photo: (c) Spatial Services, NSW Department of Customer Service, Creative Commons Attribution 4.0.
+  Ground: (c) Commonwealth of Australia (Geoscience Australia), 5 m LiDAR Digital Elevation Model, Creative Commons
+  Attribution 4.0.
+  Buildings: (c) OpenStreetMap contributors, Open Database License 1.0.
+
+Independent work using open data, not endorsed by any of the bridges' owners or operators.

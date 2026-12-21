@@ -1,0 +1,5 @@
+key,name,place,type,opened,main_span_m,side_spans_m,length_m,top_above_water_m,clearance_m,deck_width_m,main_span_times_harbour_bridge,wikidata,source
+sydney_harbour,Sydney Harbour Bridge,"Sydney, Australia",arch,1932-03-19,503,,1149,134,49,48.8,1,Q54495,Transport for NSW; Wikidata Q54495 (CC0)
+golden_gate,Golden Gate Bridge,"San Francisco, United States",suspension,1937-05-28,1280,343,2737,227,67,27,2.54,Q44440,"Golden Gate Bridge, Highway and Transportation District, Design and construction statistics; Wikidata Q44440 (CC0)"
+akashi_kaikyo,Akashi Kaikyō Bridge,"Kobe, Japan",suspension,1998-04-05,1991,960,3911,282.8,65.7,35.5,3.96,Q184213,Honshu-Shikoku Bridge Expressway; Wikidata Q184213 (CC0)
+canakkale_1915,1915 Çanakkale Bridge,"Dardanelles, Türkiye",suspension,2022-03-18,2023,770,4608,334,70,45.06,4.02,Q8077503,"General Directorate of Highways (KGM), project detail; Wikidata Q8077503 (CC0)"

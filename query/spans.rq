@@ -1,0 +1,11 @@
+SELECT ?b ?bLabel ?span ?unitLabel ?height ?hunit ?opened ?countryLabel ?coord ?typeLabel WHERE {
+  ?b p:P2787 ?st . ?st psv:P2787 ?sv . ?sv wikibase:quantityAmount ?span ; wikibase:quantityUnit ?unit .
+  ?b wdt:P31/wdt:P279* wd:Q12280 .
+  FILTER(?span > 900)
+  OPTIONAL { ?b wdt:P2048 ?height }
+  OPTIONAL { ?b wdt:P1619 ?opened }
+  OPTIONAL { ?b wdt:P17 ?country }
+  OPTIONAL { ?b wdt:P625 ?coord }
+  OPTIONAL { ?b wdt:P31 ?type }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
+}

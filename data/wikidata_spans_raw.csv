@@ -1,0 +1,585 @@
+b,bLabel,span,unitLabel,height,hunit,opened,countryLabel,coord,typeLabel
+http://www.wikidata.org/entity/Q498235,Yi Sun-sin Bridge,1545.0,metre,273.0,,2012-05-12T00:00:00Z,South Korea,Point(127.705277777 34.905833333),bridge
+http://www.wikidata.org/entity/Q498235,Yi Sun-sin Bridge,1545.0,metre,273.0,,2012-05-12T00:00:00Z,South Korea,Point(127.705277777 34.905833333),suspension bridge
+http://www.wikidata.org/entity/Q498235,Yi Sun-sin Bridge,1545.0,metre,273.0,,2012-05-12T00:00:00Z,South Korea,Point(127.705277777 34.905833333),road bridge
+http://www.wikidata.org/entity/Q1850537,Severn Bridge,988.0,metre,136.0,,1966-09-08T00:00:00Z,United Kingdom,Point(-2.64026 51.6099),bridge
+http://www.wikidata.org/entity/Q1850537,Severn Bridge,988.0,metre,136.0,,1966-09-08T00:00:00Z,United Kingdom,Point(-2.64026 51.6099),suspension bridge
+http://www.wikidata.org/entity/Q1850537,Severn Bridge,988.0,metre,136.0,,1966-09-08T00:00:00Z,United Kingdom,Point(-2.64026 51.6099),road bridge
+http://www.wikidata.org/entity/Q827735,King Fahd Causeway,5194.0,metre,,,1986-11-12T00:00:00Z,Bahrain,Point(50.335833333 26.1825),road bridge
+http://www.wikidata.org/entity/Q827735,King Fahd Causeway,5194.0,metre,,,1986-11-12T00:00:00Z,Saudi Arabia,Point(50.335833333 26.1825),road bridge
+http://www.wikidata.org/entity/Q827735,King Fahd Causeway,5194.0,metre,,,1986-11-12T00:00:00Z,Bahrain,Point(50.335833333 26.1825),causeway
+http://www.wikidata.org/entity/Q827735,King Fahd Causeway,5194.0,metre,,,1986-11-12T00:00:00Z,Saudi Arabia,Point(50.335833333 26.1825),causeway
+http://www.wikidata.org/entity/Q827735,King Fahd Causeway,5194.0,metre,,,1986-11-12T00:00:00Z,Bahrain,Point(50.335833333 26.1825),bridge–tunnel
+http://www.wikidata.org/entity/Q827735,King Fahd Causeway,5194.0,metre,,,1986-11-12T00:00:00Z,Saudi Arabia,Point(50.335833333 26.1825),bridge–tunnel
+http://www.wikidata.org/entity/Q827735,King Fahd Causeway,5194.0,metre,,,1986-11-12T00:00:00Z,Bahrain,Point(50.335833333 26.1825),international bridge
+http://www.wikidata.org/entity/Q827735,King Fahd Causeway,5194.0,metre,,,1986-11-12T00:00:00Z,Saudi Arabia,Point(50.335833333 26.1825),international bridge
+http://www.wikidata.org/entity/Q4484,Bosphorus Bridge,1074.0,metre,169.0,,1973-10-30T00:00:00Z,Turkey,Point(29.034027777 41.045555555),suspension bridge
+http://www.wikidata.org/entity/Q4484,Bosphorus Bridge,1074.0,metre,169.0,,1973-10-30T00:00:00Z,Turkey,Point(29.034027777 41.045555555),road bridge
+http://www.wikidata.org/entity/Q4484,Bosphorus Bridge,1074.0,metre,169.0,,1973-10-30T00:00:00Z,Turkey,Point(29.034027777 41.045555555),toll bridge
+http://www.wikidata.org/entity/Q4484,Bosphorus Bridge,1074.0,metre,169.0,,1973-10-30T00:00:00Z,Turkey,Point(29.034027777 41.045555555),steel bridge
+http://www.wikidata.org/entity/Q4484,Bosphorus Bridge,1074.0,metre,169.0,,1973-10-30T00:00:00Z,Turkey,Point(29.034027777 41.045555555),cross-sea bridge
+http://www.wikidata.org/entity/Q369967,Fatih Sultan Mehmet Bridge,1090.0,metre,110.0,,1988-07-03T00:00:00Z,Turkey,Point(29.061388888 41.091111111),suspension bridge
+http://www.wikidata.org/entity/Q369967,Fatih Sultan Mehmet Bridge,1090.0,metre,110.0,,1988-07-03T00:00:00Z,Turkey,Point(29.061388888 41.091111111),road bridge
+http://www.wikidata.org/entity/Q369967,Fatih Sultan Mehmet Bridge,1090.0,metre,110.0,,1988-07-03T00:00:00Z,Turkey,Point(29.061388888 41.091111111),toll bridge
+http://www.wikidata.org/entity/Q369967,Fatih Sultan Mehmet Bridge,1090.0,metre,110.0,,1988-07-03T00:00:00Z,Turkey,Point(29.061388888 41.091111111),cross-sea bridge
+http://www.wikidata.org/entity/Q7784788,Yavuz Sultan Selim Bridge,1408.0,metre,322.0,,2016-08-26T00:00:00Z,Turkey,Point(29.111666666 41.203055555),road bridge
+http://www.wikidata.org/entity/Q7784788,Yavuz Sultan Selim Bridge,1408.0,metre,322.0,,2016-08-26T00:00:00Z,Turkey,Point(29.111666666 41.203055555),road-rail bridge
+http://www.wikidata.org/entity/Q7784788,Yavuz Sultan Selim Bridge,1408.0,metre,322.0,,2016-08-26T00:00:00Z,Turkey,Point(29.111666666 41.203055555),toll bridge
+http://www.wikidata.org/entity/Q7784788,Yavuz Sultan Selim Bridge,1408.0,metre,322.0,,2016-08-26T00:00:00Z,Turkey,Point(29.111666666 41.203055555),cross-sea bridge
+http://www.wikidata.org/entity/Q7784788,Yavuz Sultan Selim Bridge,1408.0,metre,322.0,,2016-08-26T00:00:00Z,Turkey,Point(29.111666666 41.203055555),cable-stayed suspension bridge
+http://www.wikidata.org/entity/Q8077503,1915 Çanakkale Bridge,2023.0,metre,334.0,,2022-03-18T00:00:00Z,Turkey,Point(26.636694444 40.339888888),suspension bridge
+http://www.wikidata.org/entity/Q8077503,1915 Çanakkale Bridge,2023.0,metre,334.0,,2022-03-18T00:00:00Z,Turkey,Point(26.636694444 40.339888888),road bridge
+http://www.wikidata.org/entity/Q8077503,1915 Çanakkale Bridge,2023.0,metre,334.0,,2022-03-18T00:00:00Z,Turkey,Point(26.636694444 40.339888888),toll bridge
+http://www.wikidata.org/entity/Q8077503,1915 Çanakkale Bridge,2023.0,metre,334.0,,2022-03-18T00:00:00Z,Turkey,Point(26.636694444 40.339888888),steel bridge
+http://www.wikidata.org/entity/Q8077503,1915 Çanakkale Bridge,2023.0,metre,334.0,,2022-03-18T00:00:00Z,Turkey,Point(26.636694444 40.339888888),cross-sea bridge
+http://www.wikidata.org/entity/Q25338950,Osmangazi Bridge,1550.0,metre,234.425,,2016-06-30T00:00:00Z,Turkey,Point(29.515555555 40.755),suspension bridge
+http://www.wikidata.org/entity/Q25338950,Osmangazi Bridge,1550.0,metre,234.425,,2016-06-30T00:00:00Z,Turkey,Point(29.515555555 40.755),road bridge
+http://www.wikidata.org/entity/Q25338950,Osmangazi Bridge,1550.0,metre,234.425,,2016-06-30T00:00:00Z,Turkey,Point(29.515555555 40.755),toll bridge
+http://www.wikidata.org/entity/Q25338950,Osmangazi Bridge,1550.0,metre,234.425,,2016-06-30T00:00:00Z,Turkey,Point(29.515555555 40.755),cross-sea bridge
+http://www.wikidata.org/entity/Q83933487,Xiushan Bridge,926.0,metre,,,2019-01-01T00:00:00Z,People's Republic of China,Point(122.184869444 30.211080555),suspension bridge
+http://www.wikidata.org/entity/Q83933487,Xiushan Bridge,926.0,metre,,,2019-01-01T00:00:00Z,People's Republic of China,Point(122.184869444 30.211080555),road bridge
+http://www.wikidata.org/entity/Q83933487,Xiushan Bridge,926.0,metre,,,2019-01-01T00:00:00Z,People's Republic of China,Point(122.184869444 30.211080555),cross-sea bridge
+http://www.wikidata.org/entity/Q7784788,Yavuz Sultan Selim Bridge,1408.0,metre,322.0,,2016-08-26T00:00:00Z,Turkey,Point(29.111666666 41.203055555),road bridge
+http://www.wikidata.org/entity/Q7784788,Yavuz Sultan Selim Bridge,1408.0,metre,322.0,,2016-08-26T00:00:00Z,Turkey,Point(29.111666666 41.203055555),road-rail bridge
+http://www.wikidata.org/entity/Q7784788,Yavuz Sultan Selim Bridge,1408.0,metre,322.0,,2016-08-26T00:00:00Z,Turkey,Point(29.111666666 41.203055555),toll bridge
+http://www.wikidata.org/entity/Q7784788,Yavuz Sultan Selim Bridge,1408.0,metre,322.0,,2016-08-26T00:00:00Z,Turkey,Point(29.111666666 41.203055555),cross-sea bridge
+http://www.wikidata.org/entity/Q7784788,Yavuz Sultan Selim Bridge,1408.0,metre,322.0,,2016-08-26T00:00:00Z,Turkey,Point(29.111666666 41.203055555),cable-stayed suspension bridge
+http://www.wikidata.org/entity/Q117857889,Huajiang Canyon Bridge,1420.0,metre,,,2025-09-01T00:00:00Z,People's Republic of China,Point(105.588055555 25.704722222),suspension bridge
+http://www.wikidata.org/entity/Q117857889,Huajiang Canyon Bridge,1420.0,metre,,,2025-09-01T00:00:00Z,People's Republic of China,Point(105.588055555 25.704722222),road bridge
+http://www.wikidata.org/entity/Q117857889,Huajiang Canyon Bridge,1420.0,metre,,,2025-09-01T00:00:00Z,People's Republic of China,Point(105.588055555 25.704722222),motorway river bridge
+http://www.wikidata.org/entity/Q1485003,Richmond–San Rafael Bridge,1070.0,foot,99.1,,1956-09-01T00:00:00Z,United States,Point(-122.44770833 37.93532778),road bridge
+http://www.wikidata.org/entity/Q1485003,Richmond–San Rafael Bridge,1070.0,foot,99.1,,1956-09-01T00:00:00Z,United States,Point(-122.44770833 37.93532778),multi-level bridge
+http://www.wikidata.org/entity/Q1485003,Richmond–San Rafael Bridge,1070.0,foot,99.1,,1956-09-01T00:00:00Z,United States,Point(-122.44770833 37.93532778),cantilever bridge
+http://www.wikidata.org/entity/Q1485003,Richmond–San Rafael Bridge,1070.0,foot,99.1,,1956-09-01T00:00:00Z,United States,Point(-122.44770833 37.93532778),toll bridge
+http://www.wikidata.org/entity/Q1485003,Richmond–San Rafael Bridge,1070.0,foot,99.1,,1956-09-01T00:00:00Z,United States,Point(-122.44770833 37.93532778),double-decker bridge
+http://www.wikidata.org/entity/Q11145104,Taizhou Yangtze River Bridge,1080.0,metre,192.0,,2012-11-25T00:00:00Z,People's Republic of China,Point(119.876388888 32.246944444),suspension bridge
+http://www.wikidata.org/entity/Q11145104,Taizhou Yangtze River Bridge,1080.0,metre,192.0,,2012-11-25T00:00:00Z,People's Republic of China,Point(119.876388888 32.246944444),road bridge
+http://www.wikidata.org/entity/Q11145104,Taizhou Yangtze River Bridge,1080.0,metre,192.0,,2012-11-25T00:00:00Z,People's Republic of China,Point(119.876388888 32.246944444),box girder bridge
+http://www.wikidata.org/entity/Q17163750,Qingshan Yangtze River Bridge,938.0,metre,283.5,,2021-04-30T00:00:00Z,People's Republic of China,Point(114.466666666 30.679722222),cable-stayed bridge
+http://www.wikidata.org/entity/Q17163750,Qingshan Yangtze River Bridge,938.0,metre,283.5,,2021-04-30T00:00:00Z,People's Republic of China,Point(114.466666666 30.679722222),road bridge
+http://www.wikidata.org/entity/Q17163750,Qingshan Yangtze River Bridge,938.0,metre,283.5,,2021-04-30T00:00:00Z,People's Republic of China,Point(114.466666666 30.679722222),box girder bridge
+http://www.wikidata.org/entity/Q134455016,Portal North Bridge,1200.0,foot,,,2026-03-13T00:00:00Z,United States,Point(-74.094722222 40.753611111),railway bridge
+http://www.wikidata.org/entity/Q134455016,Portal North Bridge,1200.0,foot,,,2026-03-13T00:00:00Z,United States,Point(-74.094722222 40.753611111),network arch bridge
+http://www.wikidata.org/entity/Q16396,Tsing Ma Bridge,1377.0,metre,206.0,,1997-05-22T00:00:00Z,People's Republic of China,Point(114.074166666 22.351388888),suspension bridge
+http://www.wikidata.org/entity/Q16396,Tsing Ma Bridge,1377.0,metre,206.0,,1997-05-22T00:00:00Z,People's Republic of China,Point(114.074166666 22.351388888),road-rail bridge
+http://www.wikidata.org/entity/Q721152,25 de Abril Bridge,1012.8,metre,190.47,,1966-08-06T00:00:00Z,Portugal,Point(-9.178146 38.694183),suspension bridge
+http://www.wikidata.org/entity/Q721152,25 de Abril Bridge,1012.8,metre,190.47,,1966-08-06T00:00:00Z,Portugal,Point(-9.178146 38.694183),cultural heritage
+http://www.wikidata.org/entity/Q721152,25 de Abril Bridge,1012.8,metre,190.47,,1966-08-06T00:00:00Z,Portugal,Point(-9.178146 38.694183),multi-level bridge
+http://www.wikidata.org/entity/Q721152,25 de Abril Bridge,1012.8,metre,190.47,,1966-08-06T00:00:00Z,Portugal,Point(-9.178146 38.694183),road-rail bridge
+http://www.wikidata.org/entity/Q721152,25 de Abril Bridge,1012.8,metre,190.47,,1966-08-06T00:00:00Z,Portugal,Point(-9.178146 38.694183),double-decker bridge
+http://www.wikidata.org/entity/Q85879435,Changtai Yangtze River Bridge,1176.0,metre,352.0,,,People's Republic of China,Point(119.968333333 32.008611111),arch bridge
+http://www.wikidata.org/entity/Q85879435,Changtai Yangtze River Bridge,1176.0,metre,352.0,,,People's Republic of China,Point(119.968333333 32.008611111),cable-stayed bridge
+http://www.wikidata.org/entity/Q85879435,Changtai Yangtze River Bridge,1176.0,metre,352.0,,,People's Republic of China,Point(119.968333333 32.008611111),road-rail bridge
+http://www.wikidata.org/entity/Q1795478,Shimotsui-Seto Bridge,940.0,metre,149.0,,1988-01-01T00:00:00Z,Japan,Point(133.805944 34.430833),suspension bridge
+http://www.wikidata.org/entity/Q1795478,Shimotsui-Seto Bridge,940.0,metre,149.0,,1988-01-01T00:00:00Z,Japan,Point(133.805944 34.430833),road-rail bridge
+http://www.wikidata.org/entity/Q3362454,Minami Bisan-Seto Bridge,1100.0,metre,194.0,,1988-01-01T00:00:00Z,Japan,Point(133.825277777 34.364444444),suspension bridge
+http://www.wikidata.org/entity/Q3362454,Minami Bisan-Seto Bridge,1100.0,metre,194.0,,1988-01-01T00:00:00Z,Japan,Point(133.825277777 34.364444444),road-rail bridge
+http://www.wikidata.org/entity/Q3362596,Kita Bisan-Seto Bridge,990.0,metre,184.0,,1988-01-01T00:00:00Z,Japan,Point(133.8203 34.3792),suspension bridge
+http://www.wikidata.org/entity/Q3362596,Kita Bisan-Seto Bridge,990.0,metre,184.0,,1988-01-01T00:00:00Z,Japan,Point(133.8203 34.3792),road-rail bridge
+http://www.wikidata.org/entity/Q7784788,Yavuz Sultan Selim Bridge,1408.0,metre,322.0,,2016-08-26T00:00:00Z,Turkey,Point(29.111666666 41.203055555),road bridge
+http://www.wikidata.org/entity/Q7784788,Yavuz Sultan Selim Bridge,1408.0,metre,322.0,,2016-08-26T00:00:00Z,Turkey,Point(29.111666666 41.203055555),road-rail bridge
+http://www.wikidata.org/entity/Q7784788,Yavuz Sultan Selim Bridge,1408.0,metre,322.0,,2016-08-26T00:00:00Z,Turkey,Point(29.111666666 41.203055555),toll bridge
+http://www.wikidata.org/entity/Q7784788,Yavuz Sultan Selim Bridge,1408.0,metre,322.0,,2016-08-26T00:00:00Z,Turkey,Point(29.111666666 41.203055555),cross-sea bridge
+http://www.wikidata.org/entity/Q7784788,Yavuz Sultan Selim Bridge,1408.0,metre,322.0,,2016-08-26T00:00:00Z,Turkey,Point(29.111666666 41.203055555),cable-stayed suspension bridge
+http://www.wikidata.org/entity/Q17001596,Husutong Yangtze River Bridge,1092.0,metre,330.0,,2020-07-01T00:00:00Z,People's Republic of China,Point(120.713333333 32.004444444),cable-stayed bridge
+http://www.wikidata.org/entity/Q17001596,Husutong Yangtze River Bridge,1092.0,metre,330.0,,2020-07-01T00:00:00Z,People's Republic of China,Point(120.713333333 32.004444444),road-rail bridge
+http://www.wikidata.org/entity/Q17001596,Husutong Yangtze River Bridge,1092.0,metre,330.0,,2020-07-01T00:00:00Z,People's Republic of China,Point(120.713333333 32.004444444),double-decker bridge
+http://www.wikidata.org/entity/Q18785856,Wufengshan Yangtze River Bridge,1092.0,metre,203.0,,,People's Republic of China,Point(119.675 32.226944444),suspension bridge
+http://www.wikidata.org/entity/Q18785856,Wufengshan Yangtze River Bridge,1092.0,metre,203.0,,,People's Republic of China,Point(119.675 32.226944444),multi-level bridge
+http://www.wikidata.org/entity/Q18785856,Wufengshan Yangtze River Bridge,1092.0,metre,203.0,,,People's Republic of China,Point(119.675 32.226944444),road-rail bridge
+http://www.wikidata.org/entity/Q18648402,Ulsan Bridge,1150.0,metre,,,2015-06-01T00:00:00Z,South Korea,Point(129.391388888 35.511666666),bridge
+http://www.wikidata.org/entity/Q18648402,Ulsan Bridge,1150.0,metre,,,2015-06-01T00:00:00Z,South Korea,Point(129.391388888 35.511666666),suspension bridge
+http://www.wikidata.org/entity/Q4484,Bosphorus Bridge,1074.0,metre,169.0,,1973-10-30T00:00:00Z,Turkey,Point(29.034027777 41.045555555),suspension bridge
+http://www.wikidata.org/entity/Q4484,Bosphorus Bridge,1074.0,metre,169.0,,1973-10-30T00:00:00Z,Turkey,Point(29.034027777 41.045555555),road bridge
+http://www.wikidata.org/entity/Q4484,Bosphorus Bridge,1074.0,metre,169.0,,1973-10-30T00:00:00Z,Turkey,Point(29.034027777 41.045555555),toll bridge
+http://www.wikidata.org/entity/Q4484,Bosphorus Bridge,1074.0,metre,169.0,,1973-10-30T00:00:00Z,Turkey,Point(29.034027777 41.045555555),steel bridge
+http://www.wikidata.org/entity/Q4484,Bosphorus Bridge,1074.0,metre,169.0,,1973-10-30T00:00:00Z,Turkey,Point(29.034027777 41.045555555),cross-sea bridge
+http://www.wikidata.org/entity/Q44440,Golden Gate Bridge,1280.0,metre,746.0,,1937-05-28T00:00:00Z,United States,Point(-122.478611111 37.819722222),suspension bridge
+http://www.wikidata.org/entity/Q44440,Golden Gate Bridge,1280.0,metre,746.0,,1937-05-28T00:00:00Z,United States,Point(-122.478611111 37.819722222),road bridge
+http://www.wikidata.org/entity/Q44440,Golden Gate Bridge,1280.0,metre,746.0,,1937-05-28T00:00:00Z,United States,Point(-122.478611111 37.819722222),toll bridge
+http://www.wikidata.org/entity/Q44440,Golden Gate Bridge,1280.0,metre,746.0,,1937-05-28T00:00:00Z,United States,Point(-122.478611111 37.819722222),steel bridge
+http://www.wikidata.org/entity/Q184213,Akashi Kaikyō Bridge,1990.0,metre,282.8,,1998-04-05T00:00:00Z,Japan,Point(135.020277777 34.616388888),suspension bridge
+http://www.wikidata.org/entity/Q184213,Akashi Kaikyō Bridge,1991.0,metre,282.8,,1998-04-05T00:00:00Z,Japan,Point(135.020277777 34.616388888),suspension bridge
+http://www.wikidata.org/entity/Q184213,Akashi Kaikyō Bridge,1990.0,metre,282.8,,1998-04-05T00:00:00Z,Japan,Point(135.020277777 34.616388888),road bridge
+http://www.wikidata.org/entity/Q184213,Akashi Kaikyō Bridge,1991.0,metre,282.8,,1998-04-05T00:00:00Z,Japan,Point(135.020277777 34.616388888),road bridge
+http://www.wikidata.org/entity/Q184213,Akashi Kaikyō Bridge,1990.0,metre,282.8,,1998-04-05T00:00:00Z,Japan,Point(135.020277777 34.616388888),steel bridge
+http://www.wikidata.org/entity/Q184213,Akashi Kaikyō Bridge,1991.0,metre,282.8,,1998-04-05T00:00:00Z,Japan,Point(135.020277777 34.616388888),steel bridge
+http://www.wikidata.org/entity/Q933000,Forth Road Bridge,1006.0,metre,44.0,,1964-09-04T00:00:00Z,United Kingdom,Point(-3.40406 56.0017),suspension bridge
+http://www.wikidata.org/entity/Q933000,Forth Road Bridge,1006.0,metre,44.0,,1964-09-04T00:00:00Z,United Kingdom,Point(-3.40406 56.0017),road bridge
+http://www.wikidata.org/entity/Q933000,Forth Road Bridge,1006.0,metre,44.0,,1964-09-04T00:00:00Z,United Kingdom,Point(-3.40406 56.0017),steel bridge
+http://www.wikidata.org/entity/Q8077503,1915 Çanakkale Bridge,2023.0,metre,334.0,,2022-03-18T00:00:00Z,Turkey,Point(26.636694444 40.339888888),suspension bridge
+http://www.wikidata.org/entity/Q8077503,1915 Çanakkale Bridge,2023.0,metre,334.0,,2022-03-18T00:00:00Z,Turkey,Point(26.636694444 40.339888888),road bridge
+http://www.wikidata.org/entity/Q8077503,1915 Çanakkale Bridge,2023.0,metre,334.0,,2022-03-18T00:00:00Z,Turkey,Point(26.636694444 40.339888888),toll bridge
+http://www.wikidata.org/entity/Q8077503,1915 Çanakkale Bridge,2023.0,metre,334.0,,2022-03-18T00:00:00Z,Turkey,Point(26.636694444 40.339888888),steel bridge
+http://www.wikidata.org/entity/Q8077503,1915 Çanakkale Bridge,2023.0,metre,334.0,,2022-03-18T00:00:00Z,Turkey,Point(26.636694444 40.339888888),cross-sea bridge
+http://www.wikidata.org/entity/Q97015540,Clark Bridge,907.0,inch,,,,United States,Point(-119.564957 37.73961),footbridge
+http://www.wikidata.org/entity/Q97015540,Clark Bridge,907.0,inch,,,,United States,Point(-119.564957 37.73961),deck arch bridge
+http://www.wikidata.org/entity/Q1343672,Xihoumen Bridge,1650.0,metre,211.0,,2009-12-25T00:00:00Z,People's Republic of China,Point(121.915277777 30.061666666),suspension bridge
+http://www.wikidata.org/entity/Q1343672,Xihoumen Bridge,1650.0,metre,211.0,,2009-12-25T00:00:00Z,People's Republic of China,Point(121.915277777 30.061666666),highway bridge
+http://www.wikidata.org/entity/Q18618992,Jin'an Bridge,1386.0,metre,230.0,,2020-01-01T00:00:00Z,People's Republic of China,Point(100.442777777 26.821388888),suspension bridge
+http://www.wikidata.org/entity/Q18618992,Jin'an Bridge,1386.0,metre,230.0,,2020-01-01T00:00:00Z,People's Republic of China,Point(100.442777777 26.821388888),highway bridge
+http://www.wikidata.org/entity/Q125673,Verrazzano-Narrows Bridge,1298.0,metre,211.0,,1964-11-21T00:00:00Z,United States,Point(-74.045555555 40.606388888),suspension bridge
+http://www.wikidata.org/entity/Q125673,Verrazzano-Narrows Bridge,1298.0,metre,211.0,,1969-06-28T00:00:00Z,United States,Point(-74.045555555 40.606388888),suspension bridge
+http://www.wikidata.org/entity/Q125673,Verrazzano-Narrows Bridge,1298.0,metre,211.0,,1964-11-21T00:00:00Z,United States,Point(-74.045555555 40.606388888),road bridge
+http://www.wikidata.org/entity/Q125673,Verrazzano-Narrows Bridge,1298.0,metre,211.0,,1969-06-28T00:00:00Z,United States,Point(-74.045555555 40.606388888),road bridge
+http://www.wikidata.org/entity/Q125673,Verrazzano-Narrows Bridge,1298.0,metre,211.0,,1964-11-21T00:00:00Z,United States,Point(-74.045555555 40.606388888),toll bridge
+http://www.wikidata.org/entity/Q125673,Verrazzano-Narrows Bridge,1298.0,metre,211.0,,1969-06-28T00:00:00Z,United States,Point(-74.045555555 40.606388888),toll bridge
+http://www.wikidata.org/entity/Q125673,Verrazzano-Narrows Bridge,1298.0,metre,211.0,,1964-11-21T00:00:00Z,United States,Point(-74.045555555 40.606388888),double-decker bridge
+http://www.wikidata.org/entity/Q125673,Verrazzano-Narrows Bridge,1298.0,metre,211.0,,1969-06-28T00:00:00Z,United States,Point(-74.045555555 40.606388888),double-decker bridge
+http://www.wikidata.org/entity/Q721152,25 de Abril Bridge,1012.8,metre,190.47,,1966-08-06T00:00:00Z,Portugal,Point(-9.178146 38.694183),suspension bridge
+http://www.wikidata.org/entity/Q721152,25 de Abril Bridge,1012.8,metre,190.47,,1966-08-06T00:00:00Z,Portugal,Point(-9.178146 38.694183),cultural heritage
+http://www.wikidata.org/entity/Q721152,25 de Abril Bridge,1012.8,metre,190.47,,1966-08-06T00:00:00Z,Portugal,Point(-9.178146 38.694183),multi-level bridge
+http://www.wikidata.org/entity/Q721152,25 de Abril Bridge,1012.8,metre,190.47,,1966-08-06T00:00:00Z,Portugal,Point(-9.178146 38.694183),road-rail bridge
+http://www.wikidata.org/entity/Q721152,25 de Abril Bridge,1012.8,metre,190.47,,1966-08-06T00:00:00Z,Portugal,Point(-9.178146 38.694183),double-decker bridge
+http://www.wikidata.org/entity/Q1485003,Richmond–San Rafael Bridge,1070.0,foot,99.1,,1956-09-01T00:00:00Z,United States,Point(-122.44770833 37.93532778),road bridge
+http://www.wikidata.org/entity/Q1485003,Richmond–San Rafael Bridge,1070.0,foot,99.1,,1956-09-01T00:00:00Z,United States,Point(-122.44770833 37.93532778),multi-level bridge
+http://www.wikidata.org/entity/Q1485003,Richmond–San Rafael Bridge,1070.0,foot,99.1,,1956-09-01T00:00:00Z,United States,Point(-122.44770833 37.93532778),cantilever bridge
+http://www.wikidata.org/entity/Q1485003,Richmond–San Rafael Bridge,1070.0,foot,99.1,,1956-09-01T00:00:00Z,United States,Point(-122.44770833 37.93532778),toll bridge
+http://www.wikidata.org/entity/Q1485003,Richmond–San Rafael Bridge,1070.0,foot,99.1,,1956-09-01T00:00:00Z,United States,Point(-122.44770833 37.93532778),double-decker bridge
+http://www.wikidata.org/entity/Q11124688,Yangsigang Yangtze River Bridge,1700.0,metre,254.9,,2019-10-08T00:00:00Z,People's Republic of China,Point(114.256666666 30.510277777),suspension bridge
+http://www.wikidata.org/entity/Q11124688,Yangsigang Yangtze River Bridge,1700.0,metre,254.9,,2019-10-08T00:00:00Z,People's Republic of China,Point(114.256666666 30.510277777),road bridge
+http://www.wikidata.org/entity/Q11124688,Yangsigang Yangtze River Bridge,1700.0,metre,254.9,,2019-10-08T00:00:00Z,People's Republic of China,Point(114.256666666 30.510277777),footbridge
+http://www.wikidata.org/entity/Q11124688,Yangsigang Yangtze River Bridge,1700.0,metre,254.9,,2019-10-08T00:00:00Z,People's Republic of China,Point(114.256666666 30.510277777),double-decker bridge
+http://www.wikidata.org/entity/Q17001596,Husutong Yangtze River Bridge,1092.0,metre,330.0,,2020-07-01T00:00:00Z,People's Republic of China,Point(120.713333333 32.004444444),cable-stayed bridge
+http://www.wikidata.org/entity/Q17001596,Husutong Yangtze River Bridge,1092.0,metre,330.0,,2020-07-01T00:00:00Z,People's Republic of China,Point(120.713333333 32.004444444),road-rail bridge
+http://www.wikidata.org/entity/Q17001596,Husutong Yangtze River Bridge,1092.0,metre,330.0,,2020-07-01T00:00:00Z,People's Republic of China,Point(120.713333333 32.004444444),double-decker bridge
+http://www.wikidata.org/entity/Q142814258,Anqing Haikou Yangtze River Bridge,1100.0,metre,322.0,,,People's Republic of China,Point(116.961666666 30.46),bridge
+http://www.wikidata.org/entity/Q142814258,Anqing Haikou Yangtze River Bridge,1100.0,metre,322.0,,,People's Republic of China,Point(116.961666666 30.46),cable-stayed bridge
+http://www.wikidata.org/entity/Q142814258,Anqing Haikou Yangtze River Bridge,1100.0,metre,322.0,,,People's Republic of China,Point(116.961666666 30.46),double-decker bridge
+http://www.wikidata.org/entity/Q28411457,Dongting Lake Bridge Hangrui,1480.0,metre,206.0,,2018-01-28T00:00:00Z,People's Republic of China,Point(113.124722222 29.423611111),bridge
+http://www.wikidata.org/entity/Q28411457,Dongting Lake Bridge Hangrui,1480.0,metre,206.0,,2018-01-28T00:00:00Z,People's Republic of China,Point(113.124722222 29.423611111),suspension bridge
+http://www.wikidata.org/entity/Q4484,Bosphorus Bridge,1074.0,metre,169.0,,1973-10-30T00:00:00Z,Turkey,Point(29.034027777 41.045555555),suspension bridge
+http://www.wikidata.org/entity/Q4484,Bosphorus Bridge,1074.0,metre,169.0,,1973-10-30T00:00:00Z,Turkey,Point(29.034027777 41.045555555),road bridge
+http://www.wikidata.org/entity/Q4484,Bosphorus Bridge,1074.0,metre,169.0,,1973-10-30T00:00:00Z,Turkey,Point(29.034027777 41.045555555),toll bridge
+http://www.wikidata.org/entity/Q4484,Bosphorus Bridge,1074.0,metre,169.0,,1973-10-30T00:00:00Z,Turkey,Point(29.034027777 41.045555555),steel bridge
+http://www.wikidata.org/entity/Q4484,Bosphorus Bridge,1074.0,metre,169.0,,1973-10-30T00:00:00Z,Turkey,Point(29.034027777 41.045555555),cross-sea bridge
+http://www.wikidata.org/entity/Q12568,Mackinac Bridge,1158.0,metre,168.0,,1957-11-01T00:00:00Z,United States,Point(-84.728055555 45.815),suspension bridge
+http://www.wikidata.org/entity/Q12568,Mackinac Bridge,1158.0,metre,168.0,,1957-11-01T00:00:00Z,United States,Point(-84.728055555 45.815),road bridge
+http://www.wikidata.org/entity/Q12568,Mackinac Bridge,1158.0,metre,168.0,,1957-11-01T00:00:00Z,United States,Point(-84.728055555 45.815),toll bridge
+http://www.wikidata.org/entity/Q16396,Tsing Ma Bridge,1377.0,metre,206.0,,1997-05-22T00:00:00Z,People's Republic of China,Point(114.074166666 22.351388888),suspension bridge
+http://www.wikidata.org/entity/Q16396,Tsing Ma Bridge,1377.0,metre,206.0,,1997-05-22T00:00:00Z,People's Republic of China,Point(114.074166666 22.351388888),road-rail bridge
+http://www.wikidata.org/entity/Q44440,Golden Gate Bridge,1280.0,metre,746.0,,1937-05-28T00:00:00Z,United States,Point(-122.478611111 37.819722222),suspension bridge
+http://www.wikidata.org/entity/Q44440,Golden Gate Bridge,1280.0,metre,746.0,,1937-05-28T00:00:00Z,United States,Point(-122.478611111 37.819722222),road bridge
+http://www.wikidata.org/entity/Q44440,Golden Gate Bridge,1280.0,metre,746.0,,1937-05-28T00:00:00Z,United States,Point(-122.478611111 37.819722222),toll bridge
+http://www.wikidata.org/entity/Q44440,Golden Gate Bridge,1280.0,metre,746.0,,1937-05-28T00:00:00Z,United States,Point(-122.478611111 37.819722222),steel bridge
+http://www.wikidata.org/entity/Q125673,Verrazzano-Narrows Bridge,1298.0,metre,211.0,,1964-11-21T00:00:00Z,United States,Point(-74.045555555 40.606388888),suspension bridge
+http://www.wikidata.org/entity/Q125673,Verrazzano-Narrows Bridge,1298.0,metre,211.0,,1969-06-28T00:00:00Z,United States,Point(-74.045555555 40.606388888),suspension bridge
+http://www.wikidata.org/entity/Q125673,Verrazzano-Narrows Bridge,1298.0,metre,211.0,,1964-11-21T00:00:00Z,United States,Point(-74.045555555 40.606388888),road bridge
+http://www.wikidata.org/entity/Q125673,Verrazzano-Narrows Bridge,1298.0,metre,211.0,,1969-06-28T00:00:00Z,United States,Point(-74.045555555 40.606388888),road bridge
+http://www.wikidata.org/entity/Q125673,Verrazzano-Narrows Bridge,1298.0,metre,211.0,,1964-11-21T00:00:00Z,United States,Point(-74.045555555 40.606388888),toll bridge
+http://www.wikidata.org/entity/Q125673,Verrazzano-Narrows Bridge,1298.0,metre,211.0,,1969-06-28T00:00:00Z,United States,Point(-74.045555555 40.606388888),toll bridge
+http://www.wikidata.org/entity/Q125673,Verrazzano-Narrows Bridge,1298.0,metre,211.0,,1964-11-21T00:00:00Z,United States,Point(-74.045555555 40.606388888),double-decker bridge
+http://www.wikidata.org/entity/Q125673,Verrazzano-Narrows Bridge,1298.0,metre,211.0,,1969-06-28T00:00:00Z,United States,Point(-74.045555555 40.606388888),double-decker bridge
+http://www.wikidata.org/entity/Q125821,George Washington Bridge,1067.0,metre,184.0,,1931-10-24T00:00:00Z,United States,Point(-73.9525 40.851666666),suspension bridge
+http://www.wikidata.org/entity/Q125821,George Washington Bridge,1067.0,metre,184.0,,1931-10-24T00:00:00Z,United States,Point(-73.9525 40.851666666),road bridge
+http://www.wikidata.org/entity/Q125821,George Washington Bridge,1067.0,metre,184.0,,1931-10-24T00:00:00Z,United States,Point(-73.9525 40.851666666),multi-level bridge
+http://www.wikidata.org/entity/Q125821,George Washington Bridge,1067.0,metre,184.0,,1931-10-24T00:00:00Z,United States,Point(-73.9525 40.851666666),toll bridge
+http://www.wikidata.org/entity/Q184213,Akashi Kaikyō Bridge,1990.0,metre,282.8,,1998-04-05T00:00:00Z,Japan,Point(135.020277777 34.616388888),suspension bridge
+http://www.wikidata.org/entity/Q184213,Akashi Kaikyō Bridge,1991.0,metre,282.8,,1998-04-05T00:00:00Z,Japan,Point(135.020277777 34.616388888),suspension bridge
+http://www.wikidata.org/entity/Q184213,Akashi Kaikyō Bridge,1990.0,metre,282.8,,1998-04-05T00:00:00Z,Japan,Point(135.020277777 34.616388888),road bridge
+http://www.wikidata.org/entity/Q184213,Akashi Kaikyō Bridge,1991.0,metre,282.8,,1998-04-05T00:00:00Z,Japan,Point(135.020277777 34.616388888),road bridge
+http://www.wikidata.org/entity/Q184213,Akashi Kaikyō Bridge,1990.0,metre,282.8,,1998-04-05T00:00:00Z,Japan,Point(135.020277777 34.616388888),steel bridge
+http://www.wikidata.org/entity/Q184213,Akashi Kaikyō Bridge,1991.0,metre,282.8,,1998-04-05T00:00:00Z,Japan,Point(135.020277777 34.616388888),steel bridge
+http://www.wikidata.org/entity/Q259664,Wuhan Yangluo Yangtze River Bridge,1280.0,metre,,,2007-12-26T00:00:00Z,People's Republic of China,Point(114.555 30.636388888),suspension bridge
+http://www.wikidata.org/entity/Q259664,Wuhan Yangluo Yangtze River Bridge,1280.0,metre,,,2007-12-26T00:00:00Z,People's Republic of China,Point(114.555 30.636388888),road bridge
+http://www.wikidata.org/entity/Q314515,Hardanger Bridge,1310.0,metre,200.0,,2013-08-17T00:00:00Z,Norway,Point(6.829722222 60.479166666),suspension bridge
+http://www.wikidata.org/entity/Q314515,Hardanger Bridge,1310.0,metre,200.0,,2013-08-17T00:00:00Z,Norway,Point(6.829722222 60.479166666),road bridge
+http://www.wikidata.org/entity/Q369967,Fatih Sultan Mehmet Bridge,1090.0,metre,110.0,,1988-07-03T00:00:00Z,Turkey,Point(29.061388888 41.091111111),suspension bridge
+http://www.wikidata.org/entity/Q369967,Fatih Sultan Mehmet Bridge,1090.0,metre,110.0,,1988-07-03T00:00:00Z,Turkey,Point(29.061388888 41.091111111),road bridge
+http://www.wikidata.org/entity/Q369967,Fatih Sultan Mehmet Bridge,1090.0,metre,110.0,,1988-07-03T00:00:00Z,Turkey,Point(29.061388888 41.091111111),toll bridge
+http://www.wikidata.org/entity/Q369967,Fatih Sultan Mehmet Bridge,1090.0,metre,110.0,,1988-07-03T00:00:00Z,Turkey,Point(29.061388888 41.091111111),cross-sea bridge
+http://www.wikidata.org/entity/Q498235,Yi Sun-sin Bridge,1545.0,metre,273.0,,2012-05-12T00:00:00Z,South Korea,Point(127.705277777 34.905833333),bridge
+http://www.wikidata.org/entity/Q498235,Yi Sun-sin Bridge,1545.0,metre,273.0,,2012-05-12T00:00:00Z,South Korea,Point(127.705277777 34.905833333),suspension bridge
+http://www.wikidata.org/entity/Q498235,Yi Sun-sin Bridge,1545.0,metre,273.0,,2012-05-12T00:00:00Z,South Korea,Point(127.705277777 34.905833333),road bridge
+http://www.wikidata.org/entity/Q593265,Höga Kusten Bridge,1210.0,metre,182.0,,1997-12-01T00:00:00Z,Sweden,Point(17.938611111 62.797777777),suspension bridge
+http://www.wikidata.org/entity/Q721152,25 de Abril Bridge,1012.8,metre,190.47,,1966-08-06T00:00:00Z,Portugal,Point(-9.178146 38.694183),suspension bridge
+http://www.wikidata.org/entity/Q721152,25 de Abril Bridge,1012.8,metre,190.47,,1966-08-06T00:00:00Z,Portugal,Point(-9.178146 38.694183),cultural heritage
+http://www.wikidata.org/entity/Q721152,25 de Abril Bridge,1012.8,metre,190.47,,1966-08-06T00:00:00Z,Portugal,Point(-9.178146 38.694183),multi-level bridge
+http://www.wikidata.org/entity/Q721152,25 de Abril Bridge,1012.8,metre,190.47,,1966-08-06T00:00:00Z,Portugal,Point(-9.178146 38.694183),road-rail bridge
+http://www.wikidata.org/entity/Q721152,25 de Abril Bridge,1012.8,metre,190.47,,1966-08-06T00:00:00Z,Portugal,Point(-9.178146 38.694183),double-decker bridge
+http://www.wikidata.org/entity/Q761692,Pont Pierre-Laporte,2190.0,foot,116.0,,1970-01-01T00:00:00Z,Canada,Point(-71.290833333 46.745),suspension bridge
+http://www.wikidata.org/entity/Q761692,Pont Pierre-Laporte,2190.0,foot,116.0,,1970-01-01T00:00:00Z,Canada,Point(-71.290833333 46.745),road bridge
+http://www.wikidata.org/entity/Q142814258,Anqing Haikou Yangtze River Bridge,1100.0,metre,322.0,,,People's Republic of China,Point(116.961666666 30.46),bridge
+http://www.wikidata.org/entity/Q142814258,Anqing Haikou Yangtze River Bridge,1100.0,metre,322.0,,,People's Republic of China,Point(116.961666666 30.46),cable-stayed bridge
+http://www.wikidata.org/entity/Q142814258,Anqing Haikou Yangtze River Bridge,1100.0,metre,322.0,,,People's Republic of China,Point(116.961666666 30.46),double-decker bridge
+http://www.wikidata.org/entity/Q804983,Baling River Bridge,1088.0,metre,,,2009-12-23T00:00:00Z,People's Republic of China,Point(105.630277777 25.961388888),suspension bridge
+http://www.wikidata.org/entity/Q804983,Baling River Bridge,1088.0,metre,,,2009-12-23T00:00:00Z,People's Republic of China,Point(105.630277777 25.961388888),road bridge
+http://www.wikidata.org/entity/Q933000,Forth Road Bridge,1006.0,metre,44.0,,1964-09-04T00:00:00Z,United Kingdom,Point(-3.40406 56.0017),suspension bridge
+http://www.wikidata.org/entity/Q933000,Forth Road Bridge,1006.0,metre,44.0,,1964-09-04T00:00:00Z,United Kingdom,Point(-3.40406 56.0017),road bridge
+http://www.wikidata.org/entity/Q933000,Forth Road Bridge,1006.0,metre,44.0,,1964-09-04T00:00:00Z,United Kingdom,Point(-3.40406 56.0017),steel bridge
+http://www.wikidata.org/entity/Q952733,Yichang Yangtze River Highway Bridge,960.0,metre,,,2001-09-19T00:00:00Z,People's Republic of China,Point(111.392 30.5697),suspension bridge
+http://www.wikidata.org/entity/Q952733,Yichang Yangtze River Highway Bridge,960.0,metre,,,2001-09-19T00:00:00Z,People's Republic of China,Point(111.392 30.5697),road bridge
+http://www.wikidata.org/entity/Q1141014,Humber Bridge,1410.0,metre,155.5,,1981-07-17T00:00:00Z,United Kingdom,Point(-0.45 53.706944444),suspension bridge
+http://www.wikidata.org/entity/Q1141014,Humber Bridge,1410.0,metre,155.5,,1981-07-17T00:00:00Z,United Kingdom,Point(-0.45 53.706944444),road bridge
+http://www.wikidata.org/entity/Q1343672,Xihoumen Bridge,1650.0,metre,211.0,,2009-12-25T00:00:00Z,People's Republic of China,Point(121.915277777 30.061666666),suspension bridge
+http://www.wikidata.org/entity/Q1343672,Xihoumen Bridge,1650.0,metre,211.0,,2009-12-25T00:00:00Z,People's Republic of China,Point(121.915277777 30.061666666),highway bridge
+http://www.wikidata.org/entity/Q1795478,Shimotsui-Seto Bridge,940.0,metre,149.0,,1988-01-01T00:00:00Z,Japan,Point(133.805944 34.430833),suspension bridge
+http://www.wikidata.org/entity/Q1795478,Shimotsui-Seto Bridge,940.0,metre,149.0,,1988-01-01T00:00:00Z,Japan,Point(133.805944 34.430833),road-rail bridge
+http://www.wikidata.org/entity/Q1850537,Severn Bridge,988.0,metre,136.0,,1966-09-08T00:00:00Z,United Kingdom,Point(-2.64026 51.6099),bridge
+http://www.wikidata.org/entity/Q1850537,Severn Bridge,988.0,metre,136.0,,1966-09-08T00:00:00Z,United Kingdom,Point(-2.64026 51.6099),suspension bridge
+http://www.wikidata.org/entity/Q1850537,Severn Bridge,988.0,metre,136.0,,1966-09-08T00:00:00Z,United Kingdom,Point(-2.64026 51.6099),road bridge
+http://www.wikidata.org/entity/Q2625335,Jiangyin Yangtze River Bridge,1385.0,metre,190.0,,1999-01-01T00:00:00Z,People's Republic of China,Point(120.269444444 31.945277777),suspension bridge
+http://www.wikidata.org/entity/Q2625335,Jiangyin Yangtze River Bridge,1385.0,metre,190.0,,1999-01-01T00:00:00Z,People's Republic of China,Point(120.269444444 31.945277777),road bridge
+http://www.wikidata.org/entity/Q2914901,Aizhai Bridge,1176.0,metre,,,2012-03-31T00:00:00Z,People's Republic of China,Point(109.598333333 28.331944444),suspension bridge
+http://www.wikidata.org/entity/Q2914901,Aizhai Bridge,1176.0,metre,,,2012-03-31T00:00:00Z,People's Republic of China,Point(109.598333333 28.331944444),road bridge
+http://www.wikidata.org/entity/Q3055421,Huangpu Bridge,1108.0,metre,201.0,,2008-12-01T00:00:00Z,People's Republic of China,Point(113.475555555 23.071666666),suspension bridge
+http://www.wikidata.org/entity/Q3055421,Huangpu Bridge,1108.0,metre,201.0,,2008-12-01T00:00:00Z,People's Republic of China,Point(113.475555555 23.071666666),cable-stayed bridge
+http://www.wikidata.org/entity/Q3055421,Huangpu Bridge,1108.0,metre,201.0,,2008-12-01T00:00:00Z,People's Republic of China,Point(113.475555555 23.071666666),road bridge
+http://www.wikidata.org/entity/Q3362454,Minami Bisan-Seto Bridge,1100.0,metre,194.0,,1988-01-01T00:00:00Z,Japan,Point(133.825277777 34.364444444),suspension bridge
+http://www.wikidata.org/entity/Q3362454,Minami Bisan-Seto Bridge,1100.0,metre,194.0,,1988-01-01T00:00:00Z,Japan,Point(133.825277777 34.364444444),road-rail bridge
+http://www.wikidata.org/entity/Q3362596,Kita Bisan-Seto Bridge,990.0,metre,184.0,,1988-01-01T00:00:00Z,Japan,Point(133.8203 34.3792),suspension bridge
+http://www.wikidata.org/entity/Q3362596,Kita Bisan-Seto Bridge,990.0,metre,184.0,,1988-01-01T00:00:00Z,Japan,Point(133.8203 34.3792),road-rail bridge
+http://www.wikidata.org/entity/Q3396535,East bridge of the Great Belt Fixed Link,1624.0,metre,254.0,,,Denmark,Point(11.036111111 55.341944444),suspension bridge
+http://www.wikidata.org/entity/Q3396535,East bridge of the Great Belt Fixed Link,1624.0,metre,254.0,,,Denmark,Point(11.036111111 55.341944444),road bridge
+http://www.wikidata.org/entity/Q8077503,1915 Çanakkale Bridge,2023.0,metre,334.0,,2022-03-18T00:00:00Z,Turkey,Point(26.636694444 40.339888888),suspension bridge
+http://www.wikidata.org/entity/Q8077503,1915 Çanakkale Bridge,2023.0,metre,334.0,,2022-03-18T00:00:00Z,Turkey,Point(26.636694444 40.339888888),road bridge
+http://www.wikidata.org/entity/Q8077503,1915 Çanakkale Bridge,2023.0,metre,334.0,,2022-03-18T00:00:00Z,Turkey,Point(26.636694444 40.339888888),toll bridge
+http://www.wikidata.org/entity/Q8077503,1915 Çanakkale Bridge,2023.0,metre,334.0,,2022-03-18T00:00:00Z,Turkey,Point(26.636694444 40.339888888),steel bridge
+http://www.wikidata.org/entity/Q8077503,1915 Çanakkale Bridge,2023.0,metre,334.0,,2022-03-18T00:00:00Z,Turkey,Point(26.636694444 40.339888888),cross-sea bridge
+http://www.wikidata.org/entity/Q10906924,Nanjing Qixiashan Yangtze River Bridge,1418.0,metre,229.0,,2012-12-24T00:00:00Z,People's Republic of China,Point(118.940555555 32.177777777),suspension bridge
+http://www.wikidata.org/entity/Q10906924,Nanjing Qixiashan Yangtze River Bridge,1418.0,metre,229.0,,2012-12-24T00:00:00Z,People's Republic of China,Point(118.940555555 32.177777777),road bridge
+http://www.wikidata.org/entity/Q11124688,Yangsigang Yangtze River Bridge,1700.0,metre,254.9,,2019-10-08T00:00:00Z,People's Republic of China,Point(114.256666666 30.510277777),suspension bridge
+http://www.wikidata.org/entity/Q11124688,Yangsigang Yangtze River Bridge,1700.0,metre,254.9,,2019-10-08T00:00:00Z,People's Republic of China,Point(114.256666666 30.510277777),road bridge
+http://www.wikidata.org/entity/Q11124688,Yangsigang Yangtze River Bridge,1700.0,metre,254.9,,2019-10-08T00:00:00Z,People's Republic of China,Point(114.256666666 30.510277777),footbridge
+http://www.wikidata.org/entity/Q11124688,Yangsigang Yangtze River Bridge,1700.0,metre,254.9,,2019-10-08T00:00:00Z,People's Republic of China,Point(114.256666666 30.510277777),double-decker bridge
+http://www.wikidata.org/entity/Q11145104,Taizhou Yangtze River Bridge,1080.0,metre,192.0,,2012-11-25T00:00:00Z,People's Republic of China,Point(119.876388888 32.246944444),suspension bridge
+http://www.wikidata.org/entity/Q11145104,Taizhou Yangtze River Bridge,1080.0,metre,192.0,,2012-11-25T00:00:00Z,People's Republic of China,Point(119.876388888 32.246944444),road bridge
+http://www.wikidata.org/entity/Q11145104,Taizhou Yangtze River Bridge,1080.0,metre,192.0,,2012-11-25T00:00:00Z,People's Republic of China,Point(119.876388888 32.246944444),box girder bridge
+http://www.wikidata.org/entity/Q11523688,Third Kurushima Kaikyō Bridge,1030.0,metre,184.0,,,Japan,Point(132.984722222 34.115555555),suspension bridge
+http://www.wikidata.org/entity/Q11976408,Hålogaland bridge,1145.0,metre,179.0,,2018-12-09T00:00:00Z,Norway,Point(17.481388888 68.459722222),suspension bridge
+http://www.wikidata.org/entity/Q11976408,Hålogaland bridge,1145.0,metre,179.0,,2018-12-09T00:00:00Z,Norway,Point(17.481388888 68.459722222),road bridge
+http://www.wikidata.org/entity/Q14629163,Ma'anshan Yangtze River Bridge,1080.0,metre,178.8,,2013-12-31T00:00:00Z,People's Republic of China,Point(118.393055555 31.613888888),suspension bridge
+http://www.wikidata.org/entity/Q14629163,Ma'anshan Yangtze River Bridge,1080.0,metre,178.8,,2013-12-31T00:00:00Z,People's Republic of China,Point(118.393055555 31.613888888),road bridge
+http://www.wikidata.org/entity/Q17215923,Second Kurushima Kaikyō Bridge,1020.0,metre,184.0,,,Japan,Point(133.0 34.121111111),suspension bridge
+http://www.wikidata.org/entity/Q17498609,Yidu Yangtze River Bridge,1000.0,metre,151.0,,2021-02-09T00:00:00Z,People's Republic of China,Point(111.516388888 30.409722222),suspension bridge
+http://www.wikidata.org/entity/Q17498609,Yidu Yangtze River Bridge,1000.0,metre,151.0,,2021-02-09T00:00:00Z,People's Republic of China,Point(111.516388888 30.409722222),road bridge
+http://www.wikidata.org/entity/Q18618984,Qingshui River Bridge,1130.0,metre,,,2015-12-31T00:00:00Z,People's Republic of China,Point(107.19 27.029444444),suspension bridge
+http://www.wikidata.org/entity/Q18618984,Qingshui River Bridge,1130.0,metre,,,2015-12-31T00:00:00Z,People's Republic of China,Point(107.19 27.029444444),road bridge
+http://www.wikidata.org/entity/Q18618992,Jin'an Bridge,1386.0,metre,230.0,,2020-01-01T00:00:00Z,People's Republic of China,Point(100.442777777 26.821388888),suspension bridge
+http://www.wikidata.org/entity/Q18618992,Jin'an Bridge,1386.0,metre,230.0,,2020-01-01T00:00:00Z,People's Republic of China,Point(100.442777777 26.821388888),highway bridge
+http://www.wikidata.org/entity/Q136525304,Zhangjinggao Yangtze River South Bridge,2300.0,metre,350.0,,,People's Republic of China,Point(120.527222222 32.026388888),bridge
+http://www.wikidata.org/entity/Q136525304,Zhangjinggao Yangtze River South Bridge,2300.0,metre,350.0,,,People's Republic of China,Point(120.527222222 32.026388888),road bridge
+http://www.wikidata.org/entity/Q136525345,Zhangjinggao Yangtze River North Bridge,1208.0,metre,,,,People's Republic of China,Point(120.551666666 32.051944444),bridge
+http://www.wikidata.org/entity/Q136525345,Zhangjinggao Yangtze River North Bridge,1208.0,metre,,,,People's Republic of China,Point(120.551666666 32.051944444),road bridge
+http://www.wikidata.org/entity/Q129403,Edong Yangtze River Bridge,926.0,metre,,,,People's Republic of China,Point(115.072222222 30.260555555),cable-stayed bridge
+http://www.wikidata.org/entity/Q129403,Edong Yangtze River Bridge,926.0,metre,,,,People's Republic of China,Point(115.072222222 30.260555555),road bridge
+http://www.wikidata.org/entity/Q209710,Russky Bridge,1104.0,metre,321.0,,2012-07-01T00:00:00Z,Russia,Point(131.908055555 43.063611111),cable-stayed bridge
+http://www.wikidata.org/entity/Q568902,Sutong Yangtze River Bridge,1088.0,metre,306.0,,2008-06-30T00:00:00Z,People's Republic of China,Point(120.995 31.777222222),cable-stayed bridge
+http://www.wikidata.org/entity/Q568902,Sutong Yangtze River Bridge,1088.0,metre,306.0,,2008-06-30T00:00:00Z,People's Republic of China,Point(120.995 31.777222222),road bridge
+http://www.wikidata.org/entity/Q85879435,Changtai Yangtze River Bridge,1176.0,metre,352.0,,,People's Republic of China,Point(119.968333333 32.008611111),arch bridge
+http://www.wikidata.org/entity/Q85879435,Changtai Yangtze River Bridge,1176.0,metre,352.0,,,People's Republic of China,Point(119.968333333 32.008611111),cable-stayed bridge
+http://www.wikidata.org/entity/Q85879435,Changtai Yangtze River Bridge,1176.0,metre,352.0,,,People's Republic of China,Point(119.968333333 32.008611111),road-rail bridge
+http://www.wikidata.org/entity/Q18647721,Longjiang Bridge,1196.0,metre,169.7,,2016-01-01T00:00:00Z,People's Republic of China,Point(98.671944444 24.838611111),suspension bridge
+http://www.wikidata.org/entity/Q18647721,Longjiang Bridge,1196.0,metre,169.7,,2016-01-01T00:00:00Z,People's Republic of China,Point(98.671944444 24.838611111),road bridge
+http://www.wikidata.org/entity/Q18648402,Ulsan Bridge,1150.0,metre,,,2015-06-01T00:00:00Z,South Korea,Point(129.391388888 35.511666666),bridge
+http://www.wikidata.org/entity/Q18648402,Ulsan Bridge,1150.0,metre,,,2015-06-01T00:00:00Z,South Korea,Point(129.391388888 35.511666666),suspension bridge
+http://www.wikidata.org/entity/Q18785856,Wufengshan Yangtze River Bridge,1092.0,metre,203.0,,,People's Republic of China,Point(119.675 32.226944444),suspension bridge
+http://www.wikidata.org/entity/Q18785856,Wufengshan Yangtze River Bridge,1092.0,metre,203.0,,,People's Republic of China,Point(119.675 32.226944444),multi-level bridge
+http://www.wikidata.org/entity/Q18785856,Wufengshan Yangtze River Bridge,1092.0,metre,203.0,,,People's Republic of China,Point(119.675 32.226944444),road-rail bridge
+http://www.wikidata.org/entity/Q19572710,Luding Yaye Expressway Bridge,1100.0,metre,,,,People's Republic of China,Point(102.214722222 29.965833333),suspension bridge
+http://www.wikidata.org/entity/Q19572710,Luding Yaye Expressway Bridge,1100.0,metre,,,,People's Republic of China,Point(102.214722222 29.965833333),road bridge
+http://www.wikidata.org/entity/Q19852886,Qipanzhou Yangtze River Highway Bridge,1038.0,metre,,,2020-01-01T00:00:00Z,People's Republic of China,Point(115.267222222 30.1525),suspension bridge
+http://www.wikidata.org/entity/Q19852886,Qipanzhou Yangtze River Highway Bridge,1038.0,metre,,,2020-01-01T00:00:00Z,People's Republic of China,Point(115.267222222 30.1525),road bridge
+http://www.wikidata.org/entity/Q25338950,Osmangazi Bridge,1550.0,metre,234.425,,2016-06-30T00:00:00Z,Turkey,Point(29.515555555 40.755),suspension bridge
+http://www.wikidata.org/entity/Q25338950,Osmangazi Bridge,1550.0,metre,234.425,,2016-06-30T00:00:00Z,Turkey,Point(29.515555555 40.755),road bridge
+http://www.wikidata.org/entity/Q25338950,Osmangazi Bridge,1550.0,metre,234.425,,2016-06-30T00:00:00Z,Turkey,Point(29.515555555 40.755),toll bridge
+http://www.wikidata.org/entity/Q25338950,Osmangazi Bridge,1550.0,metre,234.425,,2016-06-30T00:00:00Z,Turkey,Point(29.515555555 40.755),cross-sea bridge
+http://www.wikidata.org/entity/Q28411457,Dongting Lake Bridge Hangrui,1480.0,metre,206.0,,2018-01-28T00:00:00Z,People's Republic of China,Point(113.124722222 29.423611111),bridge
+http://www.wikidata.org/entity/Q28411457,Dongting Lake Bridge Hangrui,1480.0,metre,206.0,,2018-01-28T00:00:00Z,People's Republic of China,Point(113.124722222 29.423611111),suspension bridge
+http://www.wikidata.org/entity/Q47010284,Fuma Yangtze River Bridge,1050.0,metre,,,2017-01-01T00:00:00Z,People's Republic of China,Point(108.469166666 30.834444444),suspension bridge
+http://www.wikidata.org/entity/Q47010284,Fuma Yangtze River Bridge,1050.0,metre,,,2017-01-01T00:00:00Z,People's Republic of China,Point(108.469166666 30.834444444),road bridge
+http://www.wikidata.org/entity/Q58830061,Nanjing Xinshengwei Yangtze River Bridge,1760.0,metre,263.8,,2025-11-26T00:00:00Z,People's Republic of China,Point(118.894444444 32.181944444),suspension bridge
+http://www.wikidata.org/entity/Q58830061,Nanjing Xinshengwei Yangtze River Bridge,1760.0,metre,263.8,,2025-11-26T00:00:00Z,People's Republic of China,Point(118.894444444 32.181944444),road bridge
+http://www.wikidata.org/entity/Q61085010,Brăila Bridge,1120.0,metre,192.64,,2023-07-06T00:00:00Z,Romania,Point(28.002222222 45.315),suspension bridge
+http://www.wikidata.org/entity/Q61085010,Brăila Bridge,1120.0,metre,192.64,,2023-07-06T00:00:00Z,Romania,Point(28.002222222 45.315),road bridge
+http://www.wikidata.org/entity/Q61172577,Chishuihe Bridge Chajiaotan,1200.0,metre,243.5,,,People's Republic of China,Point(106.135277777 28.165833333),suspension bridge
+http://www.wikidata.org/entity/Q61172577,Chishuihe Bridge Chajiaotan,1200.0,metre,243.5,,,People's Republic of China,Point(106.135277777 28.165833333),road bridge
+http://www.wikidata.org/entity/Q62700278,East Bridge of the Nansha Bridge,1688.0,metre,260.0,,2019-04-02T00:00:00Z,People's Republic of China,Point(113.565277777 22.884722222),suspension bridge
+http://www.wikidata.org/entity/Q62700278,East Bridge of the Nansha Bridge,1688.0,metre,260.0,,2019-04-02T00:00:00Z,People's Republic of China,Point(113.565277777 22.884722222),road bridge
+http://www.wikidata.org/entity/Q62700586,West Bridge of the Nansha Bridge,1200.0,metre,,,2019-04-02T00:00:00Z,People's Republic of China,Point(113.518611111 22.883055555),suspension bridge
+http://www.wikidata.org/entity/Q62700586,West Bridge of the Nansha Bridge,1200.0,metre,,,2019-04-02T00:00:00Z,People's Republic of China,Point(113.518611111 22.883055555),road bridge
+http://www.wikidata.org/entity/Q83933487,Xiushan Bridge,926.0,metre,,,2019-01-01T00:00:00Z,People's Republic of China,Point(122.184869444 30.211080555),suspension bridge
+http://www.wikidata.org/entity/Q83933487,Xiushan Bridge,926.0,metre,,,2019-01-01T00:00:00Z,People's Republic of China,Point(122.184869444 30.211080555),road bridge
+http://www.wikidata.org/entity/Q83933487,Xiushan Bridge,926.0,metre,,,2019-01-01T00:00:00Z,People's Republic of China,Point(122.184869444 30.211080555),cross-sea bridge
+http://www.wikidata.org/entity/Q91888152,Runyang Yangtze River South Bridge,1490.0,metre,207.0,,2005-04-30T00:00:00Z,People's Republic of China,Point(119.363611111 32.207222222),suspension bridge
+http://www.wikidata.org/entity/Q91888152,Runyang Yangtze River South Bridge,1490.0,metre,207.0,,2005-04-30T00:00:00Z,People's Republic of China,Point(119.363611111 32.207222222),road bridge
+http://www.wikidata.org/entity/Q94767072,Longtan Yangtze River Bridge,1560.0,metre,,,2025-01-01T00:00:00Z,People's Republic of China,Point(119.086111111 32.243888888),suspension bridge
+http://www.wikidata.org/entity/Q94767072,Longtan Yangtze River Bridge,1560.0,metre,,,2025-01-01T00:00:00Z,People's Republic of China,Point(119.086111111 32.243888888),viaduct
+http://www.wikidata.org/entity/Q94767072,Longtan Yangtze River Bridge,1560.0,metre,,,2025-01-01T00:00:00Z,People's Republic of China,Point(119.086111111 32.243888888),road bridge
+http://www.wikidata.org/entity/Q107225508,Wujiagang Yangtze River Bridge,1160.0,metre,,,2021-08-02T00:00:00Z,People's Republic of China,Point(111.36 30.6175),suspension bridge
+http://www.wikidata.org/entity/Q107225508,Wujiagang Yangtze River Bridge,1160.0,metre,,,2021-08-02T00:00:00Z,People's Republic of China,Point(111.36 30.6175),road bridge
+http://www.wikidata.org/entity/Q111288757,Kaizhouhu Bridge,1100.0,metre,139.0,,2021-01-01T00:00:00Z,People's Republic of China,Point(107.087222222 27.199722222),suspension bridge
+http://www.wikidata.org/entity/Q111288757,Kaizhouhu Bridge,1100.0,metre,139.0,,2021-01-01T00:00:00Z,People's Republic of China,Point(107.087222222 27.199722222),road bridge
+http://www.wikidata.org/entity/Q117857889,Huajiang Canyon Bridge,1420.0,metre,,,2025-09-01T00:00:00Z,People's Republic of China,Point(105.588055555 25.704722222),suspension bridge
+http://www.wikidata.org/entity/Q117857889,Huajiang Canyon Bridge,1420.0,metre,,,2025-09-01T00:00:00Z,People's Republic of China,Point(105.588055555 25.704722222),road bridge
+http://www.wikidata.org/entity/Q117857889,Huajiang Canyon Bridge,1420.0,metre,,,2025-09-01T00:00:00Z,People's Republic of China,Point(105.588055555 25.704722222),motorway river bridge
+http://www.wikidata.org/entity/Q132021733,Daduhe Railway Bridge Chuanzang,1060.0,metre,256.0,,,People's Republic of China,Point(102.229444444 29.930833333),suspension bridge
+http://www.wikidata.org/entity/Q132021733,Daduhe Railway Bridge Chuanzang,1060.0,metre,256.0,,,People's Republic of China,Point(102.229444444 29.930833333),railway bridge
+http://www.wikidata.org/entity/Q138805387,Q138805387,916.0,metre,,,,People's Republic of China,Point(109.552222222 31.038611111),suspension bridge
+http://www.wikidata.org/entity/Q138805387,Q138805387,916.0,metre,,,,People's Republic of China,Point(109.552222222 31.038611111),road bridge
+http://www.wikidata.org/entity/Q1587288,Stonecutters Bridge,1018.0,metre,298.0,,2009-12-20T00:00:00Z,People's Republic of China,Point(114.118333333 22.326111111),cable-stayed bridge
+http://www.wikidata.org/entity/Q1587288,Stonecutters Bridge,1018.0,metre,298.0,,2009-12-20T00:00:00Z,People's Republic of China,Point(114.118333333 22.326111111),road bridge
+http://www.wikidata.org/entity/Q3055421,Huangpu Bridge,1108.0,metre,201.0,,2008-12-01T00:00:00Z,People's Republic of China,Point(113.475555555 23.071666666),suspension bridge
+http://www.wikidata.org/entity/Q3055421,Huangpu Bridge,1108.0,metre,201.0,,2008-12-01T00:00:00Z,People's Republic of China,Point(113.475555555 23.071666666),cable-stayed bridge
+http://www.wikidata.org/entity/Q3055421,Huangpu Bridge,1108.0,metre,201.0,,2008-12-01T00:00:00Z,People's Republic of China,Point(113.475555555 23.071666666),road bridge
+http://www.wikidata.org/entity/Q4800088,Arthur Ravenel Jr. Bridge,1000.0,foot,,,2005-07-16T00:00:00Z,United States,Point(-79.915 32.80277778),cable-stayed bridge
+http://www.wikidata.org/entity/Q4800088,Arthur Ravenel Jr. Bridge,1000.0,foot,,,2005-07-16T00:00:00Z,United States,Point(-79.915 32.80277778),road bridge
+http://www.wikidata.org/entity/Q17001596,Husutong Yangtze River Bridge,1092.0,metre,330.0,,2020-07-01T00:00:00Z,People's Republic of China,Point(120.713333333 32.004444444),cable-stayed bridge
+http://www.wikidata.org/entity/Q17001596,Husutong Yangtze River Bridge,1092.0,metre,330.0,,2020-07-01T00:00:00Z,People's Republic of China,Point(120.713333333 32.004444444),road-rail bridge
+http://www.wikidata.org/entity/Q17001596,Husutong Yangtze River Bridge,1092.0,metre,330.0,,2020-07-01T00:00:00Z,People's Republic of China,Point(120.713333333 32.004444444),double-decker bridge
+http://www.wikidata.org/entity/Q17163750,Qingshan Yangtze River Bridge,938.0,metre,283.5,,2021-04-30T00:00:00Z,People's Republic of China,Point(114.466666666 30.679722222),cable-stayed bridge
+http://www.wikidata.org/entity/Q17163750,Qingshan Yangtze River Bridge,938.0,metre,283.5,,2021-04-30T00:00:00Z,People's Republic of China,Point(114.466666666 30.679722222),road bridge
+http://www.wikidata.org/entity/Q17163750,Qingshan Yangtze River Bridge,938.0,metre,283.5,,2021-04-30T00:00:00Z,People's Republic of China,Point(114.466666666 30.679722222),box girder bridge
+http://www.wikidata.org/entity/Q827735,King Fahd Causeway,5194.0,metre,,,1986-11-12T00:00:00Z,Bahrain,Point(50.335833333 26.1825),road bridge
+http://www.wikidata.org/entity/Q827735,King Fahd Causeway,5194.0,metre,,,1986-11-12T00:00:00Z,Saudi Arabia,Point(50.335833333 26.1825),road bridge
+http://www.wikidata.org/entity/Q827735,King Fahd Causeway,5194.0,metre,,,1986-11-12T00:00:00Z,Bahrain,Point(50.335833333 26.1825),causeway
+http://www.wikidata.org/entity/Q827735,King Fahd Causeway,5194.0,metre,,,1986-11-12T00:00:00Z,Saudi Arabia,Point(50.335833333 26.1825),causeway
+http://www.wikidata.org/entity/Q827735,King Fahd Causeway,5194.0,metre,,,1986-11-12T00:00:00Z,Bahrain,Point(50.335833333 26.1825),bridge–tunnel
+http://www.wikidata.org/entity/Q827735,King Fahd Causeway,5194.0,metre,,,1986-11-12T00:00:00Z,Saudi Arabia,Point(50.335833333 26.1825),bridge–tunnel
+http://www.wikidata.org/entity/Q827735,King Fahd Causeway,5194.0,metre,,,1986-11-12T00:00:00Z,Bahrain,Point(50.335833333 26.1825),international bridge
+http://www.wikidata.org/entity/Q827735,King Fahd Causeway,5194.0,metre,,,1986-11-12T00:00:00Z,Saudi Arabia,Point(50.335833333 26.1825),international bridge
+http://www.wikidata.org/entity/Q933000,Forth Road Bridge,1006.0,metre,44.0,,1964-09-04T00:00:00Z,United Kingdom,Point(-3.40406 56.0017),suspension bridge
+http://www.wikidata.org/entity/Q933000,Forth Road Bridge,1006.0,metre,44.0,,1964-09-04T00:00:00Z,United Kingdom,Point(-3.40406 56.0017),road bridge
+http://www.wikidata.org/entity/Q933000,Forth Road Bridge,1006.0,metre,44.0,,1964-09-04T00:00:00Z,United Kingdom,Point(-3.40406 56.0017),steel bridge
+http://www.wikidata.org/entity/Q952733,Yichang Yangtze River Highway Bridge,960.0,metre,,,2001-09-19T00:00:00Z,People's Republic of China,Point(111.392 30.5697),suspension bridge
+http://www.wikidata.org/entity/Q952733,Yichang Yangtze River Highway Bridge,960.0,metre,,,2001-09-19T00:00:00Z,People's Republic of China,Point(111.392 30.5697),road bridge
+http://www.wikidata.org/entity/Q1141014,Humber Bridge,1410.0,metre,155.5,,1981-07-17T00:00:00Z,United Kingdom,Point(-0.45 53.706944444),suspension bridge
+http://www.wikidata.org/entity/Q1141014,Humber Bridge,1410.0,metre,155.5,,1981-07-17T00:00:00Z,United Kingdom,Point(-0.45 53.706944444),road bridge
+http://www.wikidata.org/entity/Q1485003,Richmond–San Rafael Bridge,1070.0,foot,99.1,,1956-09-01T00:00:00Z,United States,Point(-122.44770833 37.93532778),road bridge
+http://www.wikidata.org/entity/Q1485003,Richmond–San Rafael Bridge,1070.0,foot,99.1,,1956-09-01T00:00:00Z,United States,Point(-122.44770833 37.93532778),multi-level bridge
+http://www.wikidata.org/entity/Q1485003,Richmond–San Rafael Bridge,1070.0,foot,99.1,,1956-09-01T00:00:00Z,United States,Point(-122.44770833 37.93532778),cantilever bridge
+http://www.wikidata.org/entity/Q1485003,Richmond–San Rafael Bridge,1070.0,foot,99.1,,1956-09-01T00:00:00Z,United States,Point(-122.44770833 37.93532778),toll bridge
+http://www.wikidata.org/entity/Q1485003,Richmond–San Rafael Bridge,1070.0,foot,99.1,,1956-09-01T00:00:00Z,United States,Point(-122.44770833 37.93532778),double-decker bridge
+http://www.wikidata.org/entity/Q4484,Bosphorus Bridge,1074.0,metre,169.0,,1973-10-30T00:00:00Z,Turkey,Point(29.034027777 41.045555555),suspension bridge
+http://www.wikidata.org/entity/Q4484,Bosphorus Bridge,1074.0,metre,169.0,,1973-10-30T00:00:00Z,Turkey,Point(29.034027777 41.045555555),road bridge
+http://www.wikidata.org/entity/Q4484,Bosphorus Bridge,1074.0,metre,169.0,,1973-10-30T00:00:00Z,Turkey,Point(29.034027777 41.045555555),toll bridge
+http://www.wikidata.org/entity/Q4484,Bosphorus Bridge,1074.0,metre,169.0,,1973-10-30T00:00:00Z,Turkey,Point(29.034027777 41.045555555),steel bridge
+http://www.wikidata.org/entity/Q4484,Bosphorus Bridge,1074.0,metre,169.0,,1973-10-30T00:00:00Z,Turkey,Point(29.034027777 41.045555555),cross-sea bridge
+http://www.wikidata.org/entity/Q12568,Mackinac Bridge,1158.0,metre,168.0,,1957-11-01T00:00:00Z,United States,Point(-84.728055555 45.815),suspension bridge
+http://www.wikidata.org/entity/Q12568,Mackinac Bridge,1158.0,metre,168.0,,1957-11-01T00:00:00Z,United States,Point(-84.728055555 45.815),road bridge
+http://www.wikidata.org/entity/Q12568,Mackinac Bridge,1158.0,metre,168.0,,1957-11-01T00:00:00Z,United States,Point(-84.728055555 45.815),toll bridge
+http://www.wikidata.org/entity/Q44440,Golden Gate Bridge,1280.0,metre,746.0,,1937-05-28T00:00:00Z,United States,Point(-122.478611111 37.819722222),suspension bridge
+http://www.wikidata.org/entity/Q44440,Golden Gate Bridge,1280.0,metre,746.0,,1937-05-28T00:00:00Z,United States,Point(-122.478611111 37.819722222),road bridge
+http://www.wikidata.org/entity/Q44440,Golden Gate Bridge,1280.0,metre,746.0,,1937-05-28T00:00:00Z,United States,Point(-122.478611111 37.819722222),toll bridge
+http://www.wikidata.org/entity/Q44440,Golden Gate Bridge,1280.0,metre,746.0,,1937-05-28T00:00:00Z,United States,Point(-122.478611111 37.819722222),steel bridge
+http://www.wikidata.org/entity/Q125673,Verrazzano-Narrows Bridge,1298.0,metre,211.0,,1964-11-21T00:00:00Z,United States,Point(-74.045555555 40.606388888),suspension bridge
+http://www.wikidata.org/entity/Q125673,Verrazzano-Narrows Bridge,1298.0,metre,211.0,,1969-06-28T00:00:00Z,United States,Point(-74.045555555 40.606388888),suspension bridge
+http://www.wikidata.org/entity/Q125673,Verrazzano-Narrows Bridge,1298.0,metre,211.0,,1964-11-21T00:00:00Z,United States,Point(-74.045555555 40.606388888),road bridge
+http://www.wikidata.org/entity/Q125673,Verrazzano-Narrows Bridge,1298.0,metre,211.0,,1969-06-28T00:00:00Z,United States,Point(-74.045555555 40.606388888),road bridge
+http://www.wikidata.org/entity/Q125673,Verrazzano-Narrows Bridge,1298.0,metre,211.0,,1964-11-21T00:00:00Z,United States,Point(-74.045555555 40.606388888),toll bridge
+http://www.wikidata.org/entity/Q125673,Verrazzano-Narrows Bridge,1298.0,metre,211.0,,1969-06-28T00:00:00Z,United States,Point(-74.045555555 40.606388888),toll bridge
+http://www.wikidata.org/entity/Q125673,Verrazzano-Narrows Bridge,1298.0,metre,211.0,,1964-11-21T00:00:00Z,United States,Point(-74.045555555 40.606388888),double-decker bridge
+http://www.wikidata.org/entity/Q125673,Verrazzano-Narrows Bridge,1298.0,metre,211.0,,1969-06-28T00:00:00Z,United States,Point(-74.045555555 40.606388888),double-decker bridge
+http://www.wikidata.org/entity/Q125821,George Washington Bridge,1067.0,metre,184.0,,1931-10-24T00:00:00Z,United States,Point(-73.9525 40.851666666),suspension bridge
+http://www.wikidata.org/entity/Q125821,George Washington Bridge,1067.0,metre,184.0,,1931-10-24T00:00:00Z,United States,Point(-73.9525 40.851666666),road bridge
+http://www.wikidata.org/entity/Q125821,George Washington Bridge,1067.0,metre,184.0,,1931-10-24T00:00:00Z,United States,Point(-73.9525 40.851666666),multi-level bridge
+http://www.wikidata.org/entity/Q125821,George Washington Bridge,1067.0,metre,184.0,,1931-10-24T00:00:00Z,United States,Point(-73.9525 40.851666666),toll bridge
+http://www.wikidata.org/entity/Q129403,Edong Yangtze River Bridge,926.0,metre,,,,People's Republic of China,Point(115.072222222 30.260555555),cable-stayed bridge
+http://www.wikidata.org/entity/Q129403,Edong Yangtze River Bridge,926.0,metre,,,,People's Republic of China,Point(115.072222222 30.260555555),road bridge
+http://www.wikidata.org/entity/Q184213,Akashi Kaikyō Bridge,1990.0,metre,282.8,,1998-04-05T00:00:00Z,Japan,Point(135.020277777 34.616388888),suspension bridge
+http://www.wikidata.org/entity/Q184213,Akashi Kaikyō Bridge,1991.0,metre,282.8,,1998-04-05T00:00:00Z,Japan,Point(135.020277777 34.616388888),suspension bridge
+http://www.wikidata.org/entity/Q184213,Akashi Kaikyō Bridge,1990.0,metre,282.8,,1998-04-05T00:00:00Z,Japan,Point(135.020277777 34.616388888),road bridge
+http://www.wikidata.org/entity/Q184213,Akashi Kaikyō Bridge,1991.0,metre,282.8,,1998-04-05T00:00:00Z,Japan,Point(135.020277777 34.616388888),road bridge
+http://www.wikidata.org/entity/Q184213,Akashi Kaikyō Bridge,1990.0,metre,282.8,,1998-04-05T00:00:00Z,Japan,Point(135.020277777 34.616388888),steel bridge
+http://www.wikidata.org/entity/Q184213,Akashi Kaikyō Bridge,1991.0,metre,282.8,,1998-04-05T00:00:00Z,Japan,Point(135.020277777 34.616388888),steel bridge
+http://www.wikidata.org/entity/Q259664,Wuhan Yangluo Yangtze River Bridge,1280.0,metre,,,2007-12-26T00:00:00Z,People's Republic of China,Point(114.555 30.636388888),suspension bridge
+http://www.wikidata.org/entity/Q259664,Wuhan Yangluo Yangtze River Bridge,1280.0,metre,,,2007-12-26T00:00:00Z,People's Republic of China,Point(114.555 30.636388888),road bridge
+http://www.wikidata.org/entity/Q314515,Hardanger Bridge,1310.0,metre,200.0,,2013-08-17T00:00:00Z,Norway,Point(6.829722222 60.479166666),suspension bridge
+http://www.wikidata.org/entity/Q314515,Hardanger Bridge,1310.0,metre,200.0,,2013-08-17T00:00:00Z,Norway,Point(6.829722222 60.479166666),road bridge
+http://www.wikidata.org/entity/Q369967,Fatih Sultan Mehmet Bridge,1090.0,metre,110.0,,1988-07-03T00:00:00Z,Turkey,Point(29.061388888 41.091111111),suspension bridge
+http://www.wikidata.org/entity/Q369967,Fatih Sultan Mehmet Bridge,1090.0,metre,110.0,,1988-07-03T00:00:00Z,Turkey,Point(29.061388888 41.091111111),road bridge
+http://www.wikidata.org/entity/Q369967,Fatih Sultan Mehmet Bridge,1090.0,metre,110.0,,1988-07-03T00:00:00Z,Turkey,Point(29.061388888 41.091111111),toll bridge
+http://www.wikidata.org/entity/Q369967,Fatih Sultan Mehmet Bridge,1090.0,metre,110.0,,1988-07-03T00:00:00Z,Turkey,Point(29.061388888 41.091111111),cross-sea bridge
+http://www.wikidata.org/entity/Q498235,Yi Sun-sin Bridge,1545.0,metre,273.0,,2012-05-12T00:00:00Z,South Korea,Point(127.705277777 34.905833333),bridge
+http://www.wikidata.org/entity/Q498235,Yi Sun-sin Bridge,1545.0,metre,273.0,,2012-05-12T00:00:00Z,South Korea,Point(127.705277777 34.905833333),suspension bridge
+http://www.wikidata.org/entity/Q498235,Yi Sun-sin Bridge,1545.0,metre,273.0,,2012-05-12T00:00:00Z,South Korea,Point(127.705277777 34.905833333),road bridge
+http://www.wikidata.org/entity/Q568902,Sutong Yangtze River Bridge,1088.0,metre,306.0,,2008-06-30T00:00:00Z,People's Republic of China,Point(120.995 31.777222222),cable-stayed bridge
+http://www.wikidata.org/entity/Q568902,Sutong Yangtze River Bridge,1088.0,metre,306.0,,2008-06-30T00:00:00Z,People's Republic of China,Point(120.995 31.777222222),road bridge
+http://www.wikidata.org/entity/Q761692,Pont Pierre-Laporte,2190.0,foot,116.0,,1970-01-01T00:00:00Z,Canada,Point(-71.290833333 46.745),suspension bridge
+http://www.wikidata.org/entity/Q761692,Pont Pierre-Laporte,2190.0,foot,116.0,,1970-01-01T00:00:00Z,Canada,Point(-71.290833333 46.745),road bridge
+http://www.wikidata.org/entity/Q804983,Baling River Bridge,1088.0,metre,,,2009-12-23T00:00:00Z,People's Republic of China,Point(105.630277777 25.961388888),suspension bridge
+http://www.wikidata.org/entity/Q804983,Baling River Bridge,1088.0,metre,,,2009-12-23T00:00:00Z,People's Republic of China,Point(105.630277777 25.961388888),road bridge
+http://www.wikidata.org/entity/Q94767072,Longtan Yangtze River Bridge,1560.0,metre,,,2025-01-01T00:00:00Z,People's Republic of China,Point(119.086111111 32.243888888),suspension bridge
+http://www.wikidata.org/entity/Q94767072,Longtan Yangtze River Bridge,1560.0,metre,,,2025-01-01T00:00:00Z,People's Republic of China,Point(119.086111111 32.243888888),viaduct
+http://www.wikidata.org/entity/Q94767072,Longtan Yangtze River Bridge,1560.0,metre,,,2025-01-01T00:00:00Z,People's Republic of China,Point(119.086111111 32.243888888),road bridge
+http://www.wikidata.org/entity/Q17498603,Jiayu Yangtze River Bridge,920.0,metre,255.0,,2019-11-28T00:00:00Z,People's Republic of China,Point(113.966944444 30.053333333),cable-stayed bridge
+http://www.wikidata.org/entity/Q17498603,Jiayu Yangtze River Bridge,920.0,metre,255.0,,2019-11-28T00:00:00Z,People's Republic of China,Point(113.966944444 30.053333333),road bridge
+http://www.wikidata.org/entity/Q85879435,Changtai Yangtze River Bridge,1176.0,metre,352.0,,,People's Republic of China,Point(119.968333333 32.008611111),arch bridge
+http://www.wikidata.org/entity/Q85879435,Changtai Yangtze River Bridge,1176.0,metre,352.0,,,People's Republic of China,Point(119.968333333 32.008611111),cable-stayed bridge
+http://www.wikidata.org/entity/Q85879435,Changtai Yangtze River Bridge,1176.0,metre,352.0,,,People's Republic of China,Point(119.968333333 32.008611111),road-rail bridge
+http://www.wikidata.org/entity/Q142814258,Anqing Haikou Yangtze River Bridge,1100.0,metre,322.0,,,People's Republic of China,Point(116.961666666 30.46),bridge
+http://www.wikidata.org/entity/Q142814258,Anqing Haikou Yangtze River Bridge,1100.0,metre,322.0,,,People's Republic of China,Point(116.961666666 30.46),cable-stayed bridge
+http://www.wikidata.org/entity/Q142814258,Anqing Haikou Yangtze River Bridge,1100.0,metre,322.0,,,People's Republic of China,Point(116.961666666 30.46),double-decker bridge
+http://www.wikidata.org/entity/Q1587288,Stonecutters Bridge,1018.0,metre,298.0,,2009-12-20T00:00:00Z,People's Republic of China,Point(114.118333333 22.326111111),cable-stayed bridge
+http://www.wikidata.org/entity/Q1587288,Stonecutters Bridge,1018.0,metre,298.0,,2009-12-20T00:00:00Z,People's Republic of China,Point(114.118333333 22.326111111),road bridge
+http://www.wikidata.org/entity/Q1850537,Severn Bridge,988.0,metre,136.0,,1966-09-08T00:00:00Z,United Kingdom,Point(-2.64026 51.6099),bridge
+http://www.wikidata.org/entity/Q1850537,Severn Bridge,988.0,metre,136.0,,1966-09-08T00:00:00Z,United Kingdom,Point(-2.64026 51.6099),suspension bridge
+http://www.wikidata.org/entity/Q1850537,Severn Bridge,988.0,metre,136.0,,1966-09-08T00:00:00Z,United Kingdom,Point(-2.64026 51.6099),road bridge
+http://www.wikidata.org/entity/Q2625335,Jiangyin Yangtze River Bridge,1385.0,metre,190.0,,1999-01-01T00:00:00Z,People's Republic of China,Point(120.269444444 31.945277777),suspension bridge
+http://www.wikidata.org/entity/Q2625335,Jiangyin Yangtze River Bridge,1385.0,metre,190.0,,1999-01-01T00:00:00Z,People's Republic of China,Point(120.269444444 31.945277777),road bridge
+http://www.wikidata.org/entity/Q2914901,Aizhai Bridge,1176.0,metre,,,2012-03-31T00:00:00Z,People's Republic of China,Point(109.598333333 28.331944444),suspension bridge
+http://www.wikidata.org/entity/Q2914901,Aizhai Bridge,1176.0,metre,,,2012-03-31T00:00:00Z,People's Republic of China,Point(109.598333333 28.331944444),road bridge
+http://www.wikidata.org/entity/Q3055421,Huangpu Bridge,1108.0,metre,201.0,,2008-12-01T00:00:00Z,People's Republic of China,Point(113.475555555 23.071666666),suspension bridge
+http://www.wikidata.org/entity/Q3055421,Huangpu Bridge,1108.0,metre,201.0,,2008-12-01T00:00:00Z,People's Republic of China,Point(113.475555555 23.071666666),cable-stayed bridge
+http://www.wikidata.org/entity/Q3055421,Huangpu Bridge,1108.0,metre,201.0,,2008-12-01T00:00:00Z,People's Republic of China,Point(113.475555555 23.071666666),road bridge
+http://www.wikidata.org/entity/Q3396535,East bridge of the Great Belt Fixed Link,1624.0,metre,254.0,,,Denmark,Point(11.036111111 55.341944444),suspension bridge
+http://www.wikidata.org/entity/Q3396535,East bridge of the Great Belt Fixed Link,1624.0,metre,254.0,,,Denmark,Point(11.036111111 55.341944444),road bridge
+http://www.wikidata.org/entity/Q10906924,Nanjing Qixiashan Yangtze River Bridge,1418.0,metre,229.0,,2012-12-24T00:00:00Z,People's Republic of China,Point(118.940555555 32.177777777),suspension bridge
+http://www.wikidata.org/entity/Q10906924,Nanjing Qixiashan Yangtze River Bridge,1418.0,metre,229.0,,2012-12-24T00:00:00Z,People's Republic of China,Point(118.940555555 32.177777777),road bridge
+http://www.wikidata.org/entity/Q11124688,Yangsigang Yangtze River Bridge,1700.0,metre,254.9,,2019-10-08T00:00:00Z,People's Republic of China,Point(114.256666666 30.510277777),suspension bridge
+http://www.wikidata.org/entity/Q11124688,Yangsigang Yangtze River Bridge,1700.0,metre,254.9,,2019-10-08T00:00:00Z,People's Republic of China,Point(114.256666666 30.510277777),road bridge
+http://www.wikidata.org/entity/Q11124688,Yangsigang Yangtze River Bridge,1700.0,metre,254.9,,2019-10-08T00:00:00Z,People's Republic of China,Point(114.256666666 30.510277777),footbridge
+http://www.wikidata.org/entity/Q11124688,Yangsigang Yangtze River Bridge,1700.0,metre,254.9,,2019-10-08T00:00:00Z,People's Republic of China,Point(114.256666666 30.510277777),double-decker bridge
+http://www.wikidata.org/entity/Q11145104,Taizhou Yangtze River Bridge,1080.0,metre,192.0,,2012-11-25T00:00:00Z,People's Republic of China,Point(119.876388888 32.246944444),suspension bridge
+http://www.wikidata.org/entity/Q11145104,Taizhou Yangtze River Bridge,1080.0,metre,192.0,,2012-11-25T00:00:00Z,People's Republic of China,Point(119.876388888 32.246944444),road bridge
+http://www.wikidata.org/entity/Q11145104,Taizhou Yangtze River Bridge,1080.0,metre,192.0,,2012-11-25T00:00:00Z,People's Republic of China,Point(119.876388888 32.246944444),box girder bridge
+http://www.wikidata.org/entity/Q11976408,Hålogaland bridge,1145.0,metre,179.0,,2018-12-09T00:00:00Z,Norway,Point(17.481388888 68.459722222),suspension bridge
+http://www.wikidata.org/entity/Q11976408,Hålogaland bridge,1145.0,metre,179.0,,2018-12-09T00:00:00Z,Norway,Point(17.481388888 68.459722222),road bridge
+http://www.wikidata.org/entity/Q4800088,Arthur Ravenel Jr. Bridge,1000.0,foot,,,2005-07-16T00:00:00Z,United States,Point(-79.915 32.80277778),cable-stayed bridge
+http://www.wikidata.org/entity/Q4800088,Arthur Ravenel Jr. Bridge,1000.0,foot,,,2005-07-16T00:00:00Z,United States,Point(-79.915 32.80277778),road bridge
+http://www.wikidata.org/entity/Q14629163,Ma'anshan Yangtze River Bridge,1080.0,metre,178.8,,2013-12-31T00:00:00Z,People's Republic of China,Point(118.393055555 31.613888888),suspension bridge
+http://www.wikidata.org/entity/Q14629163,Ma'anshan Yangtze River Bridge,1080.0,metre,178.8,,2013-12-31T00:00:00Z,People's Republic of China,Point(118.393055555 31.613888888),road bridge
+http://www.wikidata.org/entity/Q17163750,Qingshan Yangtze River Bridge,938.0,metre,283.5,,2021-04-30T00:00:00Z,People's Republic of China,Point(114.466666666 30.679722222),cable-stayed bridge
+http://www.wikidata.org/entity/Q17163750,Qingshan Yangtze River Bridge,938.0,metre,283.5,,2021-04-30T00:00:00Z,People's Republic of China,Point(114.466666666 30.679722222),road bridge
+http://www.wikidata.org/entity/Q17163750,Qingshan Yangtze River Bridge,938.0,metre,283.5,,2021-04-30T00:00:00Z,People's Republic of China,Point(114.466666666 30.679722222),box girder bridge
+http://www.wikidata.org/entity/Q17498603,Jiayu Yangtze River Bridge,920.0,metre,255.0,,2019-11-28T00:00:00Z,People's Republic of China,Point(113.966944444 30.053333333),cable-stayed bridge
+http://www.wikidata.org/entity/Q17498603,Jiayu Yangtze River Bridge,920.0,metre,255.0,,2019-11-28T00:00:00Z,People's Republic of China,Point(113.966944444 30.053333333),road bridge
+http://www.wikidata.org/entity/Q17498609,Yidu Yangtze River Bridge,1000.0,metre,151.0,,2021-02-09T00:00:00Z,People's Republic of China,Point(111.516388888 30.409722222),suspension bridge
+http://www.wikidata.org/entity/Q17498609,Yidu Yangtze River Bridge,1000.0,metre,151.0,,2021-02-09T00:00:00Z,People's Republic of China,Point(111.516388888 30.409722222),road bridge
+http://www.wikidata.org/entity/Q7784788,Yavuz Sultan Selim Bridge,1408.0,metre,322.0,,2016-08-26T00:00:00Z,Turkey,Point(29.111666666 41.203055555),road bridge
+http://www.wikidata.org/entity/Q7784788,Yavuz Sultan Selim Bridge,1408.0,metre,322.0,,2016-08-26T00:00:00Z,Turkey,Point(29.111666666 41.203055555),road-rail bridge
+http://www.wikidata.org/entity/Q7784788,Yavuz Sultan Selim Bridge,1408.0,metre,322.0,,2016-08-26T00:00:00Z,Turkey,Point(29.111666666 41.203055555),toll bridge
+http://www.wikidata.org/entity/Q7784788,Yavuz Sultan Selim Bridge,1408.0,metre,322.0,,2016-08-26T00:00:00Z,Turkey,Point(29.111666666 41.203055555),cross-sea bridge
+http://www.wikidata.org/entity/Q7784788,Yavuz Sultan Selim Bridge,1408.0,metre,322.0,,2016-08-26T00:00:00Z,Turkey,Point(29.111666666 41.203055555),cable-stayed suspension bridge
+http://www.wikidata.org/entity/Q8077503,1915 Çanakkale Bridge,2023.0,metre,334.0,,2022-03-18T00:00:00Z,Turkey,Point(26.636694444 40.339888888),suspension bridge
+http://www.wikidata.org/entity/Q8077503,1915 Çanakkale Bridge,2023.0,metre,334.0,,2022-03-18T00:00:00Z,Turkey,Point(26.636694444 40.339888888),road bridge
+http://www.wikidata.org/entity/Q8077503,1915 Çanakkale Bridge,2023.0,metre,334.0,,2022-03-18T00:00:00Z,Turkey,Point(26.636694444 40.339888888),toll bridge
+http://www.wikidata.org/entity/Q8077503,1915 Çanakkale Bridge,2023.0,metre,334.0,,2022-03-18T00:00:00Z,Turkey,Point(26.636694444 40.339888888),steel bridge
+http://www.wikidata.org/entity/Q8077503,1915 Çanakkale Bridge,2023.0,metre,334.0,,2022-03-18T00:00:00Z,Turkey,Point(26.636694444 40.339888888),cross-sea bridge
+http://www.wikidata.org/entity/Q18618984,Qingshui River Bridge,1130.0,metre,,,2015-12-31T00:00:00Z,People's Republic of China,Point(107.19 27.029444444),suspension bridge
+http://www.wikidata.org/entity/Q18618984,Qingshui River Bridge,1130.0,metre,,,2015-12-31T00:00:00Z,People's Republic of China,Point(107.19 27.029444444),road bridge
+http://www.wikidata.org/entity/Q18647721,Longjiang Bridge,1196.0,metre,169.7,,2016-01-01T00:00:00Z,People's Republic of China,Point(98.671944444 24.838611111),suspension bridge
+http://www.wikidata.org/entity/Q18647721,Longjiang Bridge,1196.0,metre,169.7,,2016-01-01T00:00:00Z,People's Republic of China,Point(98.671944444 24.838611111),road bridge
+http://www.wikidata.org/entity/Q19572710,Luding Yaye Expressway Bridge,1100.0,metre,,,,People's Republic of China,Point(102.214722222 29.965833333),suspension bridge
+http://www.wikidata.org/entity/Q19572710,Luding Yaye Expressway Bridge,1100.0,metre,,,,People's Republic of China,Point(102.214722222 29.965833333),road bridge
+http://www.wikidata.org/entity/Q19852886,Qipanzhou Yangtze River Highway Bridge,1038.0,metre,,,2020-01-01T00:00:00Z,People's Republic of China,Point(115.267222222 30.1525),suspension bridge
+http://www.wikidata.org/entity/Q19852886,Qipanzhou Yangtze River Highway Bridge,1038.0,metre,,,2020-01-01T00:00:00Z,People's Republic of China,Point(115.267222222 30.1525),road bridge
+http://www.wikidata.org/entity/Q25338950,Osmangazi Bridge,1550.0,metre,234.425,,2016-06-30T00:00:00Z,Turkey,Point(29.515555555 40.755),suspension bridge
+http://www.wikidata.org/entity/Q25338950,Osmangazi Bridge,1550.0,metre,234.425,,2016-06-30T00:00:00Z,Turkey,Point(29.515555555 40.755),road bridge
+http://www.wikidata.org/entity/Q25338950,Osmangazi Bridge,1550.0,metre,234.425,,2016-06-30T00:00:00Z,Turkey,Point(29.515555555 40.755),toll bridge
+http://www.wikidata.org/entity/Q25338950,Osmangazi Bridge,1550.0,metre,234.425,,2016-06-30T00:00:00Z,Turkey,Point(29.515555555 40.755),cross-sea bridge
+http://www.wikidata.org/entity/Q47010284,Fuma Yangtze River Bridge,1050.0,metre,,,2017-01-01T00:00:00Z,People's Republic of China,Point(108.469166666 30.834444444),suspension bridge
+http://www.wikidata.org/entity/Q47010284,Fuma Yangtze River Bridge,1050.0,metre,,,2017-01-01T00:00:00Z,People's Republic of China,Point(108.469166666 30.834444444),road bridge
+http://www.wikidata.org/entity/Q107225508,Wujiagang Yangtze River Bridge,1160.0,metre,,,2021-08-02T00:00:00Z,People's Republic of China,Point(111.36 30.6175),suspension bridge
+http://www.wikidata.org/entity/Q107225508,Wujiagang Yangtze River Bridge,1160.0,metre,,,2021-08-02T00:00:00Z,People's Republic of China,Point(111.36 30.6175),road bridge
+http://www.wikidata.org/entity/Q91888152,Runyang Yangtze River South Bridge,1490.0,metre,207.0,,2005-04-30T00:00:00Z,People's Republic of China,Point(119.363611111 32.207222222),suspension bridge
+http://www.wikidata.org/entity/Q91888152,Runyang Yangtze River South Bridge,1490.0,metre,207.0,,2005-04-30T00:00:00Z,People's Republic of China,Point(119.363611111 32.207222222),road bridge
+http://www.wikidata.org/entity/Q94767072,Longtan Yangtze River Bridge,1560.0,metre,,,2025-01-01T00:00:00Z,People's Republic of China,Point(119.086111111 32.243888888),suspension bridge
+http://www.wikidata.org/entity/Q94767072,Longtan Yangtze River Bridge,1560.0,metre,,,2025-01-01T00:00:00Z,People's Republic of China,Point(119.086111111 32.243888888),viaduct
+http://www.wikidata.org/entity/Q94767072,Longtan Yangtze River Bridge,1560.0,metre,,,2025-01-01T00:00:00Z,People's Republic of China,Point(119.086111111 32.243888888),road bridge
+http://www.wikidata.org/entity/Q111288757,Kaizhouhu Bridge,1100.0,metre,139.0,,2021-01-01T00:00:00Z,People's Republic of China,Point(107.087222222 27.199722222),suspension bridge
+http://www.wikidata.org/entity/Q111288757,Kaizhouhu Bridge,1100.0,metre,139.0,,2021-01-01T00:00:00Z,People's Republic of China,Point(107.087222222 27.199722222),road bridge
+http://www.wikidata.org/entity/Q58830061,Nanjing Xinshengwei Yangtze River Bridge,1760.0,metre,263.8,,2025-11-26T00:00:00Z,People's Republic of China,Point(118.894444444 32.181944444),suspension bridge
+http://www.wikidata.org/entity/Q58830061,Nanjing Xinshengwei Yangtze River Bridge,1760.0,metre,263.8,,2025-11-26T00:00:00Z,People's Republic of China,Point(118.894444444 32.181944444),road bridge
+http://www.wikidata.org/entity/Q61085010,Brăila Bridge,1120.0,metre,192.64,,2023-07-06T00:00:00Z,Romania,Point(28.002222222 45.315),suspension bridge
+http://www.wikidata.org/entity/Q61085010,Brăila Bridge,1120.0,metre,192.64,,2023-07-06T00:00:00Z,Romania,Point(28.002222222 45.315),road bridge
+http://www.wikidata.org/entity/Q61172577,Chishuihe Bridge Chajiaotan,1200.0,metre,243.5,,,People's Republic of China,Point(106.135277777 28.165833333),suspension bridge
+http://www.wikidata.org/entity/Q61172577,Chishuihe Bridge Chajiaotan,1200.0,metre,243.5,,,People's Republic of China,Point(106.135277777 28.165833333),road bridge
+http://www.wikidata.org/entity/Q62700278,East Bridge of the Nansha Bridge,1688.0,metre,260.0,,2019-04-02T00:00:00Z,People's Republic of China,Point(113.565277777 22.884722222),suspension bridge
+http://www.wikidata.org/entity/Q62700278,East Bridge of the Nansha Bridge,1688.0,metre,260.0,,2019-04-02T00:00:00Z,People's Republic of China,Point(113.565277777 22.884722222),road bridge
+http://www.wikidata.org/entity/Q62700586,West Bridge of the Nansha Bridge,1200.0,metre,,,2019-04-02T00:00:00Z,People's Republic of China,Point(113.518611111 22.883055555),suspension bridge
+http://www.wikidata.org/entity/Q62700586,West Bridge of the Nansha Bridge,1200.0,metre,,,2019-04-02T00:00:00Z,People's Republic of China,Point(113.518611111 22.883055555),road bridge
+http://www.wikidata.org/entity/Q83933487,Xiushan Bridge,926.0,metre,,,2019-01-01T00:00:00Z,People's Republic of China,Point(122.184869444 30.211080555),suspension bridge
+http://www.wikidata.org/entity/Q83933487,Xiushan Bridge,926.0,metre,,,2019-01-01T00:00:00Z,People's Republic of China,Point(122.184869444 30.211080555),road bridge
+http://www.wikidata.org/entity/Q83933487,Xiushan Bridge,926.0,metre,,,2019-01-01T00:00:00Z,People's Republic of China,Point(122.184869444 30.211080555),cross-sea bridge
+http://www.wikidata.org/entity/Q136525304,Zhangjinggao Yangtze River South Bridge,2300.0,metre,350.0,,,People's Republic of China,Point(120.527222222 32.026388888),bridge
+http://www.wikidata.org/entity/Q136525304,Zhangjinggao Yangtze River South Bridge,2300.0,metre,350.0,,,People's Republic of China,Point(120.527222222 32.026388888),road bridge
+http://www.wikidata.org/entity/Q136525345,Zhangjinggao Yangtze River North Bridge,1208.0,metre,,,,People's Republic of China,Point(120.551666666 32.051944444),bridge
+http://www.wikidata.org/entity/Q136525345,Zhangjinggao Yangtze River North Bridge,1208.0,metre,,,,People's Republic of China,Point(120.551666666 32.051944444),road bridge
+http://www.wikidata.org/entity/Q138805387,Q138805387,916.0,metre,,,,People's Republic of China,Point(109.552222222 31.038611111),suspension bridge
+http://www.wikidata.org/entity/Q138805387,Q138805387,916.0,metre,,,,People's Republic of China,Point(109.552222222 31.038611111),road bridge
+http://www.wikidata.org/entity/Q11124688,Yangsigang Yangtze River Bridge,1700.0,metre,254.9,,2019-10-08T00:00:00Z,People's Republic of China,Point(114.256666666 30.510277777),suspension bridge
+http://www.wikidata.org/entity/Q11124688,Yangsigang Yangtze River Bridge,1700.0,metre,254.9,,2019-10-08T00:00:00Z,People's Republic of China,Point(114.256666666 30.510277777),road bridge
+http://www.wikidata.org/entity/Q11124688,Yangsigang Yangtze River Bridge,1700.0,metre,254.9,,2019-10-08T00:00:00Z,People's Republic of China,Point(114.256666666 30.510277777),footbridge
+http://www.wikidata.org/entity/Q11124688,Yangsigang Yangtze River Bridge,1700.0,metre,254.9,,2019-10-08T00:00:00Z,People's Republic of China,Point(114.256666666 30.510277777),double-decker bridge
+http://www.wikidata.org/entity/Q117857889,Huajiang Canyon Bridge,1420.0,metre,,,2025-09-01T00:00:00Z,People's Republic of China,Point(105.588055555 25.704722222),suspension bridge
+http://www.wikidata.org/entity/Q117857889,Huajiang Canyon Bridge,1420.0,metre,,,2025-09-01T00:00:00Z,People's Republic of China,Point(105.588055555 25.704722222),road bridge
+http://www.wikidata.org/entity/Q117857889,Huajiang Canyon Bridge,1420.0,metre,,,2025-09-01T00:00:00Z,People's Republic of China,Point(105.588055555 25.704722222),motorway river bridge
+http://www.wikidata.org/entity/Q97015540,Clark Bridge,907.0,inch,,,,United States,Point(-119.564957 37.73961),footbridge
+http://www.wikidata.org/entity/Q97015540,Clark Bridge,907.0,inch,,,,United States,Point(-119.564957 37.73961),deck arch bridge
+http://www.wikidata.org/entity/Q132021733,Daduhe Railway Bridge Chuanzang,1060.0,metre,256.0,,,People's Republic of China,Point(102.229444444 29.930833333),suspension bridge
+http://www.wikidata.org/entity/Q132021733,Daduhe Railway Bridge Chuanzang,1060.0,metre,256.0,,,People's Republic of China,Point(102.229444444 29.930833333),railway bridge
+http://www.wikidata.org/entity/Q134455016,Portal North Bridge,1200.0,foot,,,2026-03-13T00:00:00Z,United States,Point(-74.094722222 40.753611111),railway bridge
+http://www.wikidata.org/entity/Q134455016,Portal North Bridge,1200.0,foot,,,2026-03-13T00:00:00Z,United States,Point(-74.094722222 40.753611111),network arch bridge
+http://www.wikidata.org/entity/Q125821,George Washington Bridge,1067.0,metre,184.0,,1931-10-24T00:00:00Z,United States,Point(-73.9525 40.851666666),suspension bridge
+http://www.wikidata.org/entity/Q125821,George Washington Bridge,1067.0,metre,184.0,,1931-10-24T00:00:00Z,United States,Point(-73.9525 40.851666666),road bridge
+http://www.wikidata.org/entity/Q125821,George Washington Bridge,1067.0,metre,184.0,,1931-10-24T00:00:00Z,United States,Point(-73.9525 40.851666666),multi-level bridge
+http://www.wikidata.org/entity/Q125821,George Washington Bridge,1067.0,metre,184.0,,1931-10-24T00:00:00Z,United States,Point(-73.9525 40.851666666),toll bridge
+http://www.wikidata.org/entity/Q721152,25 de Abril Bridge,1012.8,metre,190.47,,1966-08-06T00:00:00Z,Portugal,Point(-9.178146 38.694183),suspension bridge
+http://www.wikidata.org/entity/Q721152,25 de Abril Bridge,1012.8,metre,190.47,,1966-08-06T00:00:00Z,Portugal,Point(-9.178146 38.694183),cultural heritage
+http://www.wikidata.org/entity/Q721152,25 de Abril Bridge,1012.8,metre,190.47,,1966-08-06T00:00:00Z,Portugal,Point(-9.178146 38.694183),multi-level bridge
+http://www.wikidata.org/entity/Q721152,25 de Abril Bridge,1012.8,metre,190.47,,1966-08-06T00:00:00Z,Portugal,Point(-9.178146 38.694183),road-rail bridge
+http://www.wikidata.org/entity/Q721152,25 de Abril Bridge,1012.8,metre,190.47,,1966-08-06T00:00:00Z,Portugal,Point(-9.178146 38.694183),double-decker bridge
+http://www.wikidata.org/entity/Q1485003,Richmond–San Rafael Bridge,1070.0,foot,99.1,,1956-09-01T00:00:00Z,United States,Point(-122.44770833 37.93532778),road bridge
+http://www.wikidata.org/entity/Q1485003,Richmond–San Rafael Bridge,1070.0,foot,99.1,,1956-09-01T00:00:00Z,United States,Point(-122.44770833 37.93532778),multi-level bridge
+http://www.wikidata.org/entity/Q1485003,Richmond–San Rafael Bridge,1070.0,foot,99.1,,1956-09-01T00:00:00Z,United States,Point(-122.44770833 37.93532778),cantilever bridge
+http://www.wikidata.org/entity/Q1485003,Richmond–San Rafael Bridge,1070.0,foot,99.1,,1956-09-01T00:00:00Z,United States,Point(-122.44770833 37.93532778),toll bridge
+http://www.wikidata.org/entity/Q1485003,Richmond–San Rafael Bridge,1070.0,foot,99.1,,1956-09-01T00:00:00Z,United States,Point(-122.44770833 37.93532778),double-decker bridge
+http://www.wikidata.org/entity/Q18785856,Wufengshan Yangtze River Bridge,1092.0,metre,203.0,,,People's Republic of China,Point(119.675 32.226944444),suspension bridge
+http://www.wikidata.org/entity/Q18785856,Wufengshan Yangtze River Bridge,1092.0,metre,203.0,,,People's Republic of China,Point(119.675 32.226944444),multi-level bridge
+http://www.wikidata.org/entity/Q18785856,Wufengshan Yangtze River Bridge,1092.0,metre,203.0,,,People's Republic of China,Point(119.675 32.226944444),road-rail bridge
+http://www.wikidata.org/entity/Q4484,Bosphorus Bridge,1074.0,metre,169.0,,1973-10-30T00:00:00Z,Turkey,Point(29.034027777 41.045555555),suspension bridge
+http://www.wikidata.org/entity/Q4484,Bosphorus Bridge,1074.0,metre,169.0,,1973-10-30T00:00:00Z,Turkey,Point(29.034027777 41.045555555),road bridge
+http://www.wikidata.org/entity/Q4484,Bosphorus Bridge,1074.0,metre,169.0,,1973-10-30T00:00:00Z,Turkey,Point(29.034027777 41.045555555),toll bridge
+http://www.wikidata.org/entity/Q4484,Bosphorus Bridge,1074.0,metre,169.0,,1973-10-30T00:00:00Z,Turkey,Point(29.034027777 41.045555555),steel bridge
+http://www.wikidata.org/entity/Q4484,Bosphorus Bridge,1074.0,metre,169.0,,1973-10-30T00:00:00Z,Turkey,Point(29.034027777 41.045555555),cross-sea bridge
+http://www.wikidata.org/entity/Q12568,Mackinac Bridge,1158.0,metre,168.0,,1957-11-01T00:00:00Z,United States,Point(-84.728055555 45.815),suspension bridge
+http://www.wikidata.org/entity/Q12568,Mackinac Bridge,1158.0,metre,168.0,,1957-11-01T00:00:00Z,United States,Point(-84.728055555 45.815),road bridge
+http://www.wikidata.org/entity/Q12568,Mackinac Bridge,1158.0,metre,168.0,,1957-11-01T00:00:00Z,United States,Point(-84.728055555 45.815),toll bridge
+http://www.wikidata.org/entity/Q44440,Golden Gate Bridge,1280.0,metre,746.0,,1937-05-28T00:00:00Z,United States,Point(-122.478611111 37.819722222),suspension bridge
+http://www.wikidata.org/entity/Q44440,Golden Gate Bridge,1280.0,metre,746.0,,1937-05-28T00:00:00Z,United States,Point(-122.478611111 37.819722222),road bridge
+http://www.wikidata.org/entity/Q44440,Golden Gate Bridge,1280.0,metre,746.0,,1937-05-28T00:00:00Z,United States,Point(-122.478611111 37.819722222),toll bridge
+http://www.wikidata.org/entity/Q44440,Golden Gate Bridge,1280.0,metre,746.0,,1937-05-28T00:00:00Z,United States,Point(-122.478611111 37.819722222),steel bridge
+http://www.wikidata.org/entity/Q125673,Verrazzano-Narrows Bridge,1298.0,metre,211.0,,1964-11-21T00:00:00Z,United States,Point(-74.045555555 40.606388888),suspension bridge
+http://www.wikidata.org/entity/Q125673,Verrazzano-Narrows Bridge,1298.0,metre,211.0,,1969-06-28T00:00:00Z,United States,Point(-74.045555555 40.606388888),suspension bridge
+http://www.wikidata.org/entity/Q125673,Verrazzano-Narrows Bridge,1298.0,metre,211.0,,1964-11-21T00:00:00Z,United States,Point(-74.045555555 40.606388888),road bridge
+http://www.wikidata.org/entity/Q125673,Verrazzano-Narrows Bridge,1298.0,metre,211.0,,1969-06-28T00:00:00Z,United States,Point(-74.045555555 40.606388888),road bridge
+http://www.wikidata.org/entity/Q125673,Verrazzano-Narrows Bridge,1298.0,metre,211.0,,1964-11-21T00:00:00Z,United States,Point(-74.045555555 40.606388888),toll bridge
+http://www.wikidata.org/entity/Q125673,Verrazzano-Narrows Bridge,1298.0,metre,211.0,,1969-06-28T00:00:00Z,United States,Point(-74.045555555 40.606388888),toll bridge
+http://www.wikidata.org/entity/Q125673,Verrazzano-Narrows Bridge,1298.0,metre,211.0,,1964-11-21T00:00:00Z,United States,Point(-74.045555555 40.606388888),double-decker bridge
+http://www.wikidata.org/entity/Q125673,Verrazzano-Narrows Bridge,1298.0,metre,211.0,,1969-06-28T00:00:00Z,United States,Point(-74.045555555 40.606388888),double-decker bridge
+http://www.wikidata.org/entity/Q125821,George Washington Bridge,1067.0,metre,184.0,,1931-10-24T00:00:00Z,United States,Point(-73.9525 40.851666666),suspension bridge
+http://www.wikidata.org/entity/Q125821,George Washington Bridge,1067.0,metre,184.0,,1931-10-24T00:00:00Z,United States,Point(-73.9525 40.851666666),road bridge
+http://www.wikidata.org/entity/Q125821,George Washington Bridge,1067.0,metre,184.0,,1931-10-24T00:00:00Z,United States,Point(-73.9525 40.851666666),multi-level bridge
+http://www.wikidata.org/entity/Q125821,George Washington Bridge,1067.0,metre,184.0,,1931-10-24T00:00:00Z,United States,Point(-73.9525 40.851666666),toll bridge
+http://www.wikidata.org/entity/Q369967,Fatih Sultan Mehmet Bridge,1090.0,metre,110.0,,1988-07-03T00:00:00Z,Turkey,Point(29.061388888 41.091111111),suspension bridge
+http://www.wikidata.org/entity/Q369967,Fatih Sultan Mehmet Bridge,1090.0,metre,110.0,,1988-07-03T00:00:00Z,Turkey,Point(29.061388888 41.091111111),road bridge
+http://www.wikidata.org/entity/Q369967,Fatih Sultan Mehmet Bridge,1090.0,metre,110.0,,1988-07-03T00:00:00Z,Turkey,Point(29.061388888 41.091111111),toll bridge
+http://www.wikidata.org/entity/Q369967,Fatih Sultan Mehmet Bridge,1090.0,metre,110.0,,1988-07-03T00:00:00Z,Turkey,Point(29.061388888 41.091111111),cross-sea bridge
+http://www.wikidata.org/entity/Q1485003,Richmond–San Rafael Bridge,1070.0,foot,99.1,,1956-09-01T00:00:00Z,United States,Point(-122.44770833 37.93532778),road bridge
+http://www.wikidata.org/entity/Q1485003,Richmond–San Rafael Bridge,1070.0,foot,99.1,,1956-09-01T00:00:00Z,United States,Point(-122.44770833 37.93532778),multi-level bridge
+http://www.wikidata.org/entity/Q1485003,Richmond–San Rafael Bridge,1070.0,foot,99.1,,1956-09-01T00:00:00Z,United States,Point(-122.44770833 37.93532778),cantilever bridge
+http://www.wikidata.org/entity/Q1485003,Richmond–San Rafael Bridge,1070.0,foot,99.1,,1956-09-01T00:00:00Z,United States,Point(-122.44770833 37.93532778),toll bridge
+http://www.wikidata.org/entity/Q1485003,Richmond–San Rafael Bridge,1070.0,foot,99.1,,1956-09-01T00:00:00Z,United States,Point(-122.44770833 37.93532778),double-decker bridge
+http://www.wikidata.org/entity/Q7784788,Yavuz Sultan Selim Bridge,1408.0,metre,322.0,,2016-08-26T00:00:00Z,Turkey,Point(29.111666666 41.203055555),road bridge
+http://www.wikidata.org/entity/Q7784788,Yavuz Sultan Selim Bridge,1408.0,metre,322.0,,2016-08-26T00:00:00Z,Turkey,Point(29.111666666 41.203055555),road-rail bridge
+http://www.wikidata.org/entity/Q7784788,Yavuz Sultan Selim Bridge,1408.0,metre,322.0,,2016-08-26T00:00:00Z,Turkey,Point(29.111666666 41.203055555),toll bridge
+http://www.wikidata.org/entity/Q7784788,Yavuz Sultan Selim Bridge,1408.0,metre,322.0,,2016-08-26T00:00:00Z,Turkey,Point(29.111666666 41.203055555),cross-sea bridge
+http://www.wikidata.org/entity/Q7784788,Yavuz Sultan Selim Bridge,1408.0,metre,322.0,,2016-08-26T00:00:00Z,Turkey,Point(29.111666666 41.203055555),cable-stayed suspension bridge
+http://www.wikidata.org/entity/Q8077503,1915 Çanakkale Bridge,2023.0,metre,334.0,,2022-03-18T00:00:00Z,Turkey,Point(26.636694444 40.339888888),suspension bridge
+http://www.wikidata.org/entity/Q8077503,1915 Çanakkale Bridge,2023.0,metre,334.0,,2022-03-18T00:00:00Z,Turkey,Point(26.636694444 40.339888888),road bridge
+http://www.wikidata.org/entity/Q8077503,1915 Çanakkale Bridge,2023.0,metre,334.0,,2022-03-18T00:00:00Z,Turkey,Point(26.636694444 40.339888888),toll bridge
+http://www.wikidata.org/entity/Q8077503,1915 Çanakkale Bridge,2023.0,metre,334.0,,2022-03-18T00:00:00Z,Turkey,Point(26.636694444 40.339888888),steel bridge
+http://www.wikidata.org/entity/Q8077503,1915 Çanakkale Bridge,2023.0,metre,334.0,,2022-03-18T00:00:00Z,Turkey,Point(26.636694444 40.339888888),cross-sea bridge
+http://www.wikidata.org/entity/Q25338950,Osmangazi Bridge,1550.0,metre,234.425,,2016-06-30T00:00:00Z,Turkey,Point(29.515555555 40.755),suspension bridge
+http://www.wikidata.org/entity/Q25338950,Osmangazi Bridge,1550.0,metre,234.425,,2016-06-30T00:00:00Z,Turkey,Point(29.515555555 40.755),road bridge
+http://www.wikidata.org/entity/Q25338950,Osmangazi Bridge,1550.0,metre,234.425,,2016-06-30T00:00:00Z,Turkey,Point(29.515555555 40.755),toll bridge
+http://www.wikidata.org/entity/Q25338950,Osmangazi Bridge,1550.0,metre,234.425,,2016-06-30T00:00:00Z,Turkey,Point(29.515555555 40.755),cross-sea bridge
+http://www.wikidata.org/entity/Q827735,King Fahd Causeway,5194.0,metre,,,1986-11-12T00:00:00Z,Bahrain,Point(50.335833333 26.1825),road bridge
+http://www.wikidata.org/entity/Q827735,King Fahd Causeway,5194.0,metre,,,1986-11-12T00:00:00Z,Saudi Arabia,Point(50.335833333 26.1825),road bridge
+http://www.wikidata.org/entity/Q827735,King Fahd Causeway,5194.0,metre,,,1986-11-12T00:00:00Z,Bahrain,Point(50.335833333 26.1825),causeway
+http://www.wikidata.org/entity/Q827735,King Fahd Causeway,5194.0,metre,,,1986-11-12T00:00:00Z,Saudi Arabia,Point(50.335833333 26.1825),causeway
+http://www.wikidata.org/entity/Q827735,King Fahd Causeway,5194.0,metre,,,1986-11-12T00:00:00Z,Bahrain,Point(50.335833333 26.1825),bridge–tunnel
+http://www.wikidata.org/entity/Q827735,King Fahd Causeway,5194.0,metre,,,1986-11-12T00:00:00Z,Saudi Arabia,Point(50.335833333 26.1825),bridge–tunnel
+http://www.wikidata.org/entity/Q827735,King Fahd Causeway,5194.0,metre,,,1986-11-12T00:00:00Z,Bahrain,Point(50.335833333 26.1825),international bridge
+http://www.wikidata.org/entity/Q827735,King Fahd Causeway,5194.0,metre,,,1986-11-12T00:00:00Z,Saudi Arabia,Point(50.335833333 26.1825),international bridge

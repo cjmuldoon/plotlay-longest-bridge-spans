@@ -1,0 +1,106 @@
+{
+ "date": "2026-12-21",
+ "bridges": {
+  "sydney_harbour": {
+   "name": "Sydney Harbour Bridge",
+   "place": "Sydney, Australia",
+   "type": "arch",
+   "span": 503,
+   "total": 1149,
+   "tower": 134,
+   "clearance": 49,
+   "width": 48.8,
+   "pylons": 89,
+   "opened": "1932-03-19",
+   "colour": "grey",
+   "src": "Transport for NSW; Wikidata Q54495 (CC0)",
+   "wikidata": "Q54495"
+  },
+  "golden_gate": {
+   "name": "Golden Gate Bridge",
+   "place": "San Francisco, United States",
+   "type": "suspension",
+   "span": 1280,
+   "side": 343,
+   "total": 2737,
+   "tower": 227,
+   "clearance": 67,
+   "width": 27,
+   "opened": "1937-05-28",
+   "colour": "orange",
+   "src": "Golden Gate Bridge, Highway and Transportation District, Design and construction statistics; Wikidata Q44440 (CC0)",
+   "wikidata": "Q44440"
+  },
+  "akashi_kaikyo": {
+   "name": "Akashi Kaikyō Bridge",
+   "place": "Kobe, Japan",
+   "type": "suspension",
+   "span": 1991,
+   "side": 960,
+   "total": 3911,
+   "tower": 282.8,
+   "clearance": 65.7,
+   "width": 35.5,
+   "opened": "1998-04-05",
+   "colour": "green",
+   "src": "Honshu-Shikoku Bridge Expressway; Wikidata Q184213 (CC0)",
+   "wikidata": "Q184213"
+  },
+  "canakkale_1915": {
+   "name": "1915 Çanakkale Bridge",
+   "place": "Dardanelles, Türkiye",
+   "type": "suspension",
+   "span": 2023,
+   "side": 770,
+   "total": 4608,
+   "tower": 334,
+   "cable": 318,
+   "clearance": 70,
+   "width": 45.06,
+   "opened": "2022-03-18",
+   "colour": "red",
+   "src": "General Directorate of Highways (KGM), project detail; Wikidata Q8077503 (CC0)",
+   "wikidata": "Q8077503"
+  }
+ },
+ "compared": {
+  "golden_gate": {
+   "span_times": 2.54,
+   "top_times": 1.69
+  },
+  "akashi_kaikyo": {
+   "span_times": 3.96,
+   "top_times": 2.11
+  },
+  "canakkale_1915": {
+   "span_times": 4.02,
+   "top_times": 2.49
+  }
+ },
+ "headline": {
+  "span_m": 2023,
+  "times_harbour_bridge": 4.02
+ },
+ "wikidata_1000m": {
+  "count": 46,
+  "since_2010": 27,
+  "records": [
+   "George Washington Bridge",
+   "Golden Gate Bridge",
+   "Verrazzano-Narrows Bridge",
+   "Humber Bridge",
+   "Akashi Kaikyō Bridge",
+   "1915 Çanakkale Bridge"
+  ],
+  "query_date": "2026-12-21"
+ },
+ "placement": {
+  "arch": [
+   -33.85226,
+   151.21069
+  ],
+  "bearing_deg": 27.4,
+  "offset_m": 700
+ },
+ "note": "A massing model at true size: span, towers, clearance and deck width are the published figures; the structure is simplified."
+}
