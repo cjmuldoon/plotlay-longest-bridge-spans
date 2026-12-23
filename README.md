@@ -59,5 +59,6 @@ Wikidata lists 46 suspension bridges open to traffic with a main span of 1,000 m
 - Spans of 1,000 m and more: Wikidata, CC0.
 - Aerial photo in the pictures: © Spatial Services, NSW Department of Customer Service, CC BY 4.0.
 - Ground: © Commonwealth of Australia (Geoscience Australia), CC BY 4.0. Buildings: © OpenStreetMap contributors, ODbL 1.0.
+- Flags in the chart: circle-flags (HatScripts), MIT.
 
 Code: MIT (`LICENSE`). Data and pictures: see `LICENSE-DATA` and `NOTICE`. Made with [Plotlay](https://www.getplotlay.com). Independent work using open data, not endorsed by any of the bridges' owners or operators.
