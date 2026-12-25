@@ -3,7 +3,7 @@
 Two tables, both in `data/`:
 
 - `data/spans_1000m.csv`: one row per suspension bridge open to traffic with a main span of 1,000 m or more (46), from Wikidata: `wikidata`, `name`, `country`, `opened`, `year`, `main_span_m` and `longest_when_opened` (yes for the six that were the longest in the world when they opened).
-- `data/bridges.csv`: the four bridges in the 3D view (the Sydney Harbour Bridge and the three record spans since 1937) with the operators' figures: span, side spans, length, top above the water, clearance, deck width and the main span as a multiple of the Harbour Bridge's.
+- `data/bridges.csv`: the four bridges in the 3D view (the Sydney Harbour Bridge and the three spans that each held the record) with the operators' figures: span, side spans, length, top above the water, clearance, deck width and the main span as a multiple of the Harbour Bridge's.
 
 ## Load it
 

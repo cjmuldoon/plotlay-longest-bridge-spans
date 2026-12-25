@@ -1,6 +1,6 @@
 # The world's longest bridge spans, across Sydney Harbour
 
-The three suspension bridges that have held the record for the longest span since 1937, built in Plotlay from their published figures and laid across Sydney Harbour at true size, beside the Sydney Harbour Bridge, all three from the same camera. **Live version, with the video:** [getplotlay.com/showcase/longest-bridge-spans](https://www.getplotlay.com/showcase/longest-bridge-spans/)
+Three suspension bridges that each held the record for the longest span when they opened, built in Plotlay from their published figures and laid across Sydney Harbour at true size, beside the Sydney Harbour Bridge, all three from the same camera. **Live version, with the video:** [getplotlay.com/showcase/longest-bridge-spans](https://www.getplotlay.com/showcase/longest-bridge-spans/)
 
 ![The 1915 Çanakkale Bridge at true size behind the Sydney Harbour Bridge, in Plotlay's 3D view](visuals/3d-canakkale.jpg)
 
